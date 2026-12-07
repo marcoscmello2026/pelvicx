@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Silhueta abstrata e círculos de atenção representando consciência corporal">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D141D"/>
+      <stop offset="1" stop-color="#121D27"/>
+    </linearGradient>
+    <radialGradient id="glow4" cx=".62" cy=".42" r=".5">
+      <stop offset="0" stop-color="#EF4444" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#EF4444" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bodyLine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E5E7EB" stop-opacity=".6"/>
+      <stop offset=".6" stop-color="#F87171" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#B91C1C" stop-opacity=".2"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#FFFFFF" fill-opacity=".07"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg4)"/>
+  <rect width="800" height="500" fill="url(#dots)"/>
+  <rect width="800" height="500" fill="url(#glow4)"/>
+  <g transform="translate(270 60)">
+    <path d="M132 18c46 0 78 34 78 84 0 34-14 62-36 78l18 32c40 22 64 62 70 112l8 84H10l8-84c6-50 30-90 70-112l18-32c-22-16-36-44-36-78 0-50 32-84 78-84Z" fill="none" stroke="url(#bodyLine)" stroke-width="1.5"/>
+    <path d="M132 112v150" stroke="#F87171" stroke-width="1" opacity=".5"/>
+    <ellipse cx="132" cy="260" rx="58" ry="24" fill="none" stroke="#F87171" stroke-width="1.2" opacity=".8"/>
+    <ellipse cx="132" cy="260" rx="82" ry="34" fill="none" stroke="#F87171" stroke-width=".8" opacity=".35"/>
+    <circle cx="132" cy="260" r="4" fill="#F87171"/>
+  </g>
+  <g fill="none" stroke="#9CA3AF" opacity=".25">
+    <circle cx="618" cy="184" r="64"/>
+    <circle cx="618" cy="184" r="88" stroke-dasharray="2 10"/>
+    <path d="M580 352h148M580 368h104"/>
+  </g>
+  <g fill="#F87171" opacity=".85">
+    <circle cx="618" cy="96" r="2.6"/>
+    <circle cx="618" cy="272" r="2.6"/>
+    <circle cx="530" cy="184" r="2.2"/>
+    <circle cx="706" cy="184" r="2.2"/>
+  </g>
+  <text x="74" y="448" fill="#EF4444" font-family="Arial, sans-serif" font-size="11" letter-spacing="4">PELVICX · CONSCIÊNCIA</text>
+</svg>

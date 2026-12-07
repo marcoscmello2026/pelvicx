@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Plataforma — PelvicX</title>
+  <meta name="description" content="Sua plataforma PelvicX: treino guiado, jornada educativa, biblioteca e evolução de hábitos.">
+  <meta name="theme-color" content="#0B0F14">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body class="app-page">
+  <a class="skip-link" href="#app-view">Ir para o conteúdo</a>
+  <div class="page-loader" aria-hidden="true"><div class="page-loader__mark"><div class="page-loader__ring"></div></div></div>
+
+  <div class="app-shell">
+    <aside class="app-sidebar" aria-label="Navegação da plataforma">
+      <div class="sidebar__top">
+        <a class="brand" href="index.html" aria-label="PelvicX — início">
+          <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round"><path d="M4 16.5 9.2 4l5.6 16L20 8.5"/></svg></span>
+          <span>Pelvic<span class="brand__x">X</span></span>
+        </a>
+        <span class="badge badge--demo sidebar__demo" data-demo-badge hidden>demo</span>
+      </div>
+
+      <div class="sidebar__section-label">Sua plataforma</div>
+      <nav class="app-nav" aria-label="Seções">
+        <button class="app-nav__item is-active" type="button" data-nav="inicio" aria-current="page">
+          <span data-icon="home" data-icon-size="19"></span><span>Início</span><span class="app-nav__marker"></span>
+        </button>
+        <button class="app-nav__item" type="button" data-nav="treinar">
+          <span data-icon="train" data-icon-size="19"></span><span>Treinar</span><span class="app-nav__marker"></span>
+        </button>
+        <button class="app-nav__item" type="button" data-nav="aprender">
+          <span data-icon="book" data-icon-size="19"></span><span>Aprender</span><span class="app-nav__marker"></span>
+        </button>
+        <button class="app-nav__item" type="button" data-nav="evolucao">
+          <span data-icon="chart" data-icon-size="19"></span><span>Evolução</span><span class="app-nav__marker"></span>
+        </button>
+        <button class="app-nav__item" type="button" data-nav="perfil">
+          <span data-icon="user" data-icon-size="19"></span><span>Perfil</span><span class="app-nav__marker"></span>
+        </button>
+      </nav>
+
+      <div class="sidebar__sep"></div>
+      <div class="sidebar__section-label">Atalhos</div>
+      <div class="app-nav app-nav--secondary">
+        <a class="app-nav__item" href="relatorio.html">
+          <span data-icon="fileText" data-icon-size="18"></span><span>Meu relatório</span>
+        </a>
+        <a class="app-nav__item" href="planos.html">
+          <span data-icon="sparkles" data-icon-size="18"></span><span>Planos</span>
+        </a>
+        <a class="app-nav__item" href="privacidade.html">
+          <span data-icon="shield" data-icon-size="18"></span><span>Privacidade</span>
+        </a>
+      </div>
+
+      <div class="sidebar__footer">
+        <div class="sidebar-plan" data-sidebar-plan></div>
+        <button class="sidebar-user" type="button" data-nav="perfil">
+          <span class="avatar" data-sidebar-avatar>PX</span>
+          <span class="sidebar-user__copy">
+            <strong data-sidebar-name>Seu perfil</strong>
+            <span data-sidebar-email>Conta demonstrativa</span>
+          </span>
+          <span data-icon="chevronRight" data-icon-size="15"></span>
+        </button>
+      </div>
+    </aside>
+
+    <div class="app-body">
+      <header class="app-topbar">
+        <div class="app-topbar__left">
+          <a class="app-topbar__brand" href="index.html" aria-label="PelvicX">
+            <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round"><path d="M4 16.5 9.2 4l5.6 16L20 8.5"/></svg></span>
+          </a>
+          <div class="app-topbar__title">
+            <span class="app-topbar__kicker" data-page-kicker>Ciclo de aprendizado</span>
+            <h1 data-page-title>Início</h1>
+          </div>
+        </div>
+        <div class="app-topbar__right">
+          <span class="app-access-pill" data-access-pill><span class="dot"></span> Acesso ativo</span>
+          <span class="app-date" data-app-date></span>
+          <a class="icon-button app-topbar__report" href="relatorio.html" aria-label="Abrir meu relatório" title="Meu relatório">
+            <span data-icon="fileText" data-icon-size="18"></span>
+          </a>
+          <button class="app-topbar__profile" type="button" data-nav="perfil" aria-label="Abrir perfil">
+            <span class="avatar" data-topbar-avatar>PX</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="app-main" id="app-view" tabindex="-1">
+        <div class="app-loading">
+          <div class="skeleton" style="height:20px;width:160px;margin-bottom:16px"></div>
+          <div class="skeleton" style="height:44px;width:52%;margin-bottom:12px"></div>
+          <div class="skeleton" style="height:16px;width:36%;margin-bottom:32px"></div>
+          <div class="skeleton" style="height:240px;width:100%;border-radius:24px;margin-bottom:18px"></div>
+          <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px">
+            <div class="skeleton" style="height:100px"></div><div class="skeleton" style="height:100px"></div><div class="skeleton" style="height:100px"></div><div class="skeleton" style="height:100px"></div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <nav class="bottom-nav" aria-label="Navegação principal">
+    <button class="bottom-nav__item is-active" type="button" data-nav="inicio">
+      <span data-icon="home" data-icon-size="21"></span><span>Início</span>
+    </button>
+    <button class="bottom-nav__item" type="button" data-nav="treinar">
+      <span data-icon="train" data-icon-size="21"></span><span>Treinar</span>
+    </button>
+    <button class="bottom-nav__item" type="button" data-nav="aprender">
+      <span data-icon="book" data-icon-size="21"></span><span>Aprender</span>
+    </button>
+    <button class="bottom-nav__item" type="button" data-nav="evolucao">
+      <span data-icon="chart" data-icon-size="21"></span><span>Evolução</span>
+    </button>
+    <button class="bottom-nav__item" type="button" data-nav="perfil">
+      <span data-icon="user" data-icon-size="21"></span><span>Perfil</span>
+    </button>
+  </nav>
+
+  <div data-trainer-root></div>
+  <noscript><div style="position:fixed;inset:auto 16px 16px;z-index:300;padding:16px;background:#1F2937;color:#fff;font-family:sans-serif;border-radius:12px">Ative o JavaScript para usar a plataforma PelvicX.</div></noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
