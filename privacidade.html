@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Política de Privacidade — PelvicX</title>
+  <meta name="description" content="Saiba quais dados a demonstração da PelvicX mantém no navegador, como são usados e como solicitar exclusão.">
+  <meta name="theme-color" content="#0B0F14">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body class="funnel-page legal-page">
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="funnel-header">
+    <div class="funnel-header__inner">
+      <a class="brand" href="index.html" aria-label="PelvicX — início">
+        <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round"><path d="M4 16.5 9.2 4l5.6 16L20 8.5"/></svg></span>
+        <span>Pelvic<span class="brand__x">X</span></span>
+      </a>
+      <div class="funnel-header__right">
+        <a class="funnel-header__link" href="index.html"><span>Voltar ao início</span><span data-icon="arrowLeft" data-icon-size="14"></span></a>
+        <a class="funnel-header__link" href="termos.html"><span>Termos de uso</span><span data-icon="arrowUpRight" data-icon-size="14"></span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="funnel-main" id="conteudo">
+    <div class="container">
+      <div class="legal-hero">
+        <span class="badge badge--red"><span class="dot"></span> Privacidade desde o início</span>
+        <h1>Política de Privacidade</h1>
+        <p>Esta política descreve como a demonstração da PelvicX trata dados no seu navegador. Ela não descreve uma operação de produção final, que deverá ter servidor, autenticação, controles de acesso e processos formais de privacidade.</p>
+        <div class="legal-hero__meta">
+          <span>Versão 1.0 · demonstração</span>
+          <span>Atualizada em <span data-current-year></span></span>
+          <span>Produto educativo</span>
+        </div>
+      </div>
+
+      <div class="legal-layout">
+        <aside class="legal-toc" aria-label="Índice da política">
+          <span>Nesta página</span>
+          <a href="#escopo">1. Escopo</a>
+          <a href="#dados">2. Dados no navegador</a>
+          <a href="#nao-coletamos">3. O que não fazemos</a>
+          <a href="#finalidades">4. Finalidades</a>
+          <a href="#compartilhamento">5. Compartilhamento</a>
+          <a href="#seguranca">6. Segurança</a>
+          <a href="#direitos">7. Seus direitos</a>
+          <a href="#retencao">8. Retenção</a>
+          <a href="#menores">9. Idade mínima</a>
+          <a href="#contato">10. Contato</a>
+        </aside>
+
+        <div class="legal-content">
+          <section class="legal-section" id="escopo">
+            <h2>1. Escopo e responsabilidade</h2>
+            <p>A PelvicX é, nesta versão, um produto demonstrativo de educação e treinamento guiado do assoalho pélvico. Todo o processamento descrito aqui ocorre localmente no navegador. Não há backend de produção, autenticação real nem pagamento real.</p>
+            <p>Informações sobre saúde íntima são sensíveis. Por isso, a demonstração foi construída para coletar o mínimo necessário e para separar respostas educativas, dados de conta e dados comerciais.</p>
+            <div class="legal-callout">
+              <span data-icon="info" data-icon-size="16"></span>
+              <span>Este documento deve ser revisado por profissional jurídico e de proteção de dados antes de qualquer lançamento comercial. Ele não constitui parecer jurídico.</span>
+            </div>
+          </section>
+
+          <section class="legal-section" id="dados">
+            <h2>2. Quais dados ficam no seu navegador</h2>
+            <p>Na demonstração, os dados permanecem no seu dispositivo. Não existe sincronização entre aparelhos.</p>
+            <table class="legal-table">
+              <thead><tr><th>Categoria</th><th>Onde fica</th><th>Para que serve</th></tr></thead>
+              <tbody>
+                <tr><td>Respostas do quiz e triagem de segurança</td><td><code>sessionStorage</code></td><td>Gerar seu perfil educativo na mesma sessão. Apagadas ao fechar a aba.</td></tr>
+                <tr><td>Resumo educativo derivado</td><td><code>localStorage</code></td><td>Exibir o relatório e recomendações. Contém apenas objetivo, familiaridade autodeclarada, disponibilidade e preferências.</td></tr>
+                <tr><td>Conta demonstrativa</td><td><code>localStorage</code></td><td>Nome e e-mail informados para identificar a experiência local.</td></tr>
+                <tr><td>Plano, pagamentos simulados e acesso</td><td><code>localStorage</code></td><td>Simular a jornada comercial e liberar a plataforma na demonstração.</td></tr>
+                <tr><td>Atividades, conteúdos concluídos, favoritos e conquistas</td><td><code>localStorage</code></td><td>Exibir histórico, calendário, gráficos de uso e gamificação.</td></tr>
+                <tr><td>Preferências de áudio, vibração, lembretes e acessibilidade</td><td><code>localStorage</code></td><td>Manter suas escolhas de interface neste navegador.</td></tr>
+              </tbody>
+            </table>
+            <p>O <code>localStorage</code> é específico do navegador e do dispositivo. Se você limpar os dados do site, trocar de navegador ou usar outro aparelho, as informações não estarão disponíveis.</p>
+          </section>
+
+          <section class="legal-section" id="nao-coletamos">
+            <h2>3. O que a demonstração não faz</h2>
+            <ul>
+              <li>Não realiza diagnóstico, não estima força muscular e não atribui doenças.</li>
+              <li>Não envia respostas do quiz ou da triagem em URLs, parâmetros de consulta ou eventos de publicidade.</li>
+              <li>Não transmite dados íntimos para Meta Pixel, Google Ads ou ferramentas semelhantes. A demonstração não inclui pixels de anúncios.</li>
+              <li>Não armazena respostas brutas de dor, sintomas urinários ou dificuldade de relaxamento no <code>localStorage</code>.</li>
+              <li>Não coleta dados de cartão, não processa cobranças reais e não armazena chaves ou credenciais secretas no frontend.</li>
+              <li>Não usa autenticação de produção. O acesso local é uma simulação de experiência, não um controle de segurança.</li>
+            </ul>
+          </section>
+
+          <section class="legal-section" id="finalidades">
+            <h2>4. Finalidades do uso local</h2>
+            <p>Os dados locais são usados exclusivamente para:</p>
+            <ul>
+              <li>personalizar o resultado gratuito e o relatório educativo;</li>
+              <li>simular a compra do relatório e dos planos;</li>
+              <li>permitir o uso do Trainer, da jornada e da Academy;</li>
+              <li>registrar atividades na plataforma e exibir indicadores de uso;</li>
+              <li>aplicar preferências de acessibilidade e áudio;</li>
+              <li>possibilitar a exportação e a exclusão solicitadas por você.</li>
+            </ul>
+            <p>O consentimento para o quiz é solicitado antes do início. Você pode interromper o quiz a qualquer momento e fechar a aba para descartar as respostas da sessão.</p>
+          </section>
+
+          <section class="legal-section" id="compartilhamento">
+            <h2>5. Compartilhamento</h2>
+            <p>Nesta versão não há compartilhamento com terceiros, porque não há backend próprio nem integração real com pagamento, publicidade ou analytics.</p>
+            <p>Em uma futura versão de produção, dados poderão ser processados por provedores de infraestrutura, autenticação e pagamento. Esses fornecedores deverão ser contratados com obrigações de confidencialidade e segurança, e a política deverá informar categorias de dados, finalidades, retenção e transferências internacionais.</p>
+            <p>Se o produto vier a usar ferramentas de publicidade, informações de saúde e respostas de triagem não deverão ser incluídas em eventos de conversão, públicos personalizados ou pixels.</p>
+          </section>
+
+          <section class="legal-section" id="seguranca">
+            <h2>6. Segurança e limites da demonstração</h2>
+            <p>O ambiente local não oferece as garantias de segurança de um produto de produção. Qualquer pessoa com acesso ao mesmo navegador e perfil pode visualizar os dados locais. Não use esta demonstração para inserir informações reais de saúde ou dados sensíveis.</p>
+            <p>Em produção, serão necessários controles como autenticação segura, autorização, criptografia em trânsito e em repouso, segregação de dados, registros de auditoria, gestão de incidentes e validação de webhooks no servidor.</p>
+            <div class="legal-callout">
+              <span data-icon="shield" data-icon-size="16"></span>
+              <span>Não simule segurança real no frontend. A liberação de acesso e a confirmação de pagamentos devem ser validadas no servidor.</span>
+            </div>
+          </section>
+
+          <section class="legal-section" id="direitos">
+            <h2>7. Seus direitos e controles</h2>
+            <p>Na demonstração, você pode:</p>
+            <ul>
+              <li><strong>Exportar</strong> seus dados locais em JSON na área de perfil;</li>
+              <li><strong>Apagar</strong> os dados locais na área de perfil ou entrar em contato pelo e-mail abaixo;</li>
+              <li><strong>Sair</strong> da sessão demonstrativa sem apagar automaticamente o histórico;</li>
+              <li><strong>Refazer o quiz</strong> a qualquer momento;</li>
+              <li><strong>Desativar</strong> áudio, vibração, lembretes e movimento reduzido.</li>
+            </ul>
+            <p>Em uma versão de produção, você poderá solicitar confirmação de tratamento, acesso, correção, portabilidade, anonimização, bloqueio, eliminação e revogação de consentimento, conforme a legislação aplicável, incluindo a Lei Geral de Proteção de Dados (LGPD).</p>
+          </section>
+
+          <section class="legal-section" id="retencao">
+            <h2>8. Retenção e exclusão</h2>
+            <p>Os dados locais permanecem no navegador até que você os apague, limpe os dados do site, use o botão de exclusão no perfil ou um novo perfil de demonstração substitua os dados existentes.</p>
+            <p>As respostas brutas do quiz e da triagem são mantidas em <code>sessionStorage</code> até o fechamento da aba ou até serem sobrescritas por uma nova sessão do quiz. O resumo educativo mínimo pode permanecer no <code>localStorage</code> até a exclusão.</p>
+            <p>A exclusão local é imediata na demonstração. Em produção, a exclusão deverá ser processada no servidor, com registro e prazo compatível com obrigações legais aplicáveis.</p>
+          </section>
+
+          <section class="legal-section" id="menores">
+            <h2>9. Idade mínima</h2>
+            <p>O produto é destinado a homens adultos, maiores de 18 anos. A demonstração não foi projetada para coleta de dados de crianças ou adolescentes. Se você tiver menos de 18 anos, não utilize a plataforma.</p>
+          </section>
+
+          <section class="legal-section" id="contato">
+            <h2>10. Contato</h2>
+            <p>Dúvidas sobre privacidade, pedidos de informação ou solicitações de exclusão podem ser encaminhados ao contato abaixo. Como esta é uma demonstração, o endereço é ilustrativo e deverá ser substituído por um canal oficial antes do lançamento.</p>
+            <div class="legal-contact">
+              <span class="icon-tile" data-icon="mail" data-icon-size="20"></span>
+              <div><strong>Privacidade PelvicX</strong><a href="mailto:privacidade@pelvicx.app">privacidade@pelvicx.app</a></div>
+            </div>
+            <p>Também é possível acessar a área de perfil da plataforma para exportar ou apagar os dados locais.</p>
+          </section>
+
+          <p class="text-xs text-muted" style="margin-top:24px;line-height:1.7">Esta política é um documento demonstrativo. Ela deverá ser revisada e complementada antes de qualquer operação comercial, incluindo informações sobre controlador, encarregado de dados, bases legais, transferências internacionais e prazos de retenção.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="funnel-footer">
+    <div class="funnel-footer__inner">
+      <span>© <span data-current-year></span> PelvicX · Política demonstrativa</span>
+      <div class="funnel-footer__links">
+        <a href="index.html">Início</a>
+        <a href="termos.html">Termos de uso</a>
+        <a href="app.html#perfil">Meus dados</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/legal.js"></script>
+</body>
+</html>

@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>PelvicX — Conheça seu corpo. Desenvolva seu controle.</title>
+  <meta name="description" content="Plataforma educativa de consciência e treinamento guiado do assoalho pélvico masculino. Quiz gratuito, relatório educativo e rotina de aprendizado.">
+  <meta name="theme-color" content="#0B0F14">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta property="og:title" content="PelvicX — Conheça seu corpo. Desenvolva seu controle.">
+  <meta property="og:description" content="Educação, consciência corporal e treinamento guiado do assoalho pélvico masculino. Comece pelo seu perfil educativo gratuito.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="assets/images/og-pelvicx.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="PelvicX — Conheça seu corpo. Desenvolva seu controle.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+  <div class="page-loader" aria-hidden="true">
+    <div class="page-loader__mark"><div class="page-loader__ring"></div></div>
+  </div>
+
+  <header class="site-header" data-site-header>
+    <div class="header__inner">
+      <a class="brand" href="index.html" aria-label="PelvicX — início">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16.5 9.2 4l5.6 16L20 8.5"/></svg>
+        </span>
+        <span>Pelvic<span class="brand__x">X</span></span>
+      </a>
+      <nav class="header__nav" aria-label="Navegação principal">
+        <a href="#plataforma">Plataforma</a>
+        <a href="#metodo">Método</a>
+        <a href="#app">Por dentro</a>
+        <a href="#jornada">Jornada</a>
+        <a href="#faq">Dúvidas</a>
+      </nav>
+      <div class="header__actions">
+        <a class="header__login" href="login.html">Entrar</a>
+        <a class="btn btn--primary btn--sm" href="quiz.html">Descobrir meu perfil</a>
+        <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+          <span data-icon="menu" data-icon-size="20"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" data-mobile-menu>
+    <nav aria-label="Navegação mobile">
+      <a href="#plataforma">Plataforma <span data-icon="chevronRight" data-icon-size="16"></span></a>
+      <a href="#metodo">Método <span data-icon="chevronRight" data-icon-size="16"></span></a>
+      <a href="#app">Por dentro do app <span data-icon="chevronRight" data-icon-size="16"></span></a>
+      <a href="#jornada">Jornada <span data-icon="chevronRight" data-icon-size="16"></span></a>
+      <a href="#faq">Dúvidas <span data-icon="chevronRight" data-icon-size="16"></span></a>
+      <a href="login.html">Entrar</a>
+    </nav>
+    <a class="btn btn--primary btn--block" href="quiz.html">Descobrir meu perfil gratuito <span data-icon="arrowRight" data-icon-size="18" data-icon-class="icon--arrow"></span></a>
+  </div>
+
+  <main id="conteudo">
+    <section class="hero">
+      <div class="grid-fade" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <span class="badge badge--red hero__badge"><span class="dot"></span> Educação e consciência corporal masculina</span>
+          <h1>
+            <span class="line">Conheça seu corpo.</span>
+            <span class="line">Desenvolva seu <em>controle</em>.</span>
+          </h1>
+          <p class="hero__sub">
+            Uma plataforma de aprendizado e treinamento guiado do assoalho pélvico,
+            desenvolvida para ajudar homens a construir uma rotina de consciência corporal
+            e saúde íntima.
+          </p>
+          <div class="btn-group hero__actions">
+            <a class="btn btn--primary btn--lg" href="quiz.html">
+              Descobrir meu perfil gratuito
+              <span data-icon="arrowRight" data-icon-size="18" data-icon-class="icon--arrow"></span>
+            </a>
+            <a class="btn btn--secondary btn--lg" href="#metodo">
+              Entender o método
+            </a>
+          </div>
+          <div class="hero__micro">
+            <span><span data-icon="clock" data-icon-size="14"></span> Quiz de cerca de 3 minutos</span>
+            <span><span data-icon="lock" data-icon-size="14"></span> Sem cartão para começar</span>
+          </div>
+          <div class="hero__trust">
+            <div class="hero__trust-item">
+              <strong>Sem diagnóstico</strong>
+              <span>Educação, não avaliação clínica.</span>
+            </div>
+            <div class="hero__trust-item">
+              <strong>Sem promessas</strong>
+              <span>Nenhum resultado garantido.</span>
+            </div>
+            <div class="hero__trust-item">
+              <strong>Discrição por padrão</strong>
+              <span>Dados sensíveis fora do radar.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-label="Prévia visual do aplicativo PelvicX">
+          <div class="hero-orbit" aria-hidden="true">
+            <span class="hero-orbit__dot hero-orbit__dot--a"></span>
+            <span class="hero-orbit__dot hero-orbit__dot--b"></span>
+            <span class="hero-orbit__dot hero-orbit__dot--c"></span>
+          </div>
+          <div class="float-card float-card--streak" aria-hidden="true">
+            <span class="float-card__icon" data-icon="flame" data-icon-size="17"></span>
+            <div class="float-card__copy"><span>Sequência atual</span><strong>4 dias ativos</strong></div>
+          </div>
+          <div class="float-card float-card--next" aria-hidden="true">
+            <span class="float-card__icon" data-icon="play" data-icon-size="16"></span>
+            <div class="float-card__copy"><span>Próxima atividade</span><strong>6 min · guiada</strong></div>
+          </div>
+          <div class="phone-wrap">
+            <div class="phone">
+              <div class="phone__notch"></div>
+              <div class="phone__screen">
+                <div class="phone__status">
+                  <span>9:41</span>
+                  <span class="phone__status-icons">
+                    <span data-icon="activity" data-icon-size="10"></span>
+                    <span data-icon="cloud" data-icon-size="10"></span>
+                  </span>
+                </div>
+                <div class="phone__content">
+                  <div class="phone__brand-row">
+                    <span class="brand">
+                      <span class="brand__mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round"><path d="M4 16.5 9.2 4l5.6 16L20 8.5"/></svg></span>
+                      <span>Pelvic<span class="brand__x">X</span></span>
+                    </span>
+                    <span class="phone__avatar">RM</span>
+                  </div>
+                  <div class="phone__hello">
+                    <span>Boa tarde, Rafael.</span>
+                    <strong>Seu próximo passo.</strong>
+                  </div>
+                  <div class="phone__journey"><span>Ciclo 01 · Fundamentos</span><span>38%</span></div>
+                  <div class="phone__ring-card">
+                    <div class="phone__ring">
+                      <svg viewBox="0 0 160 160" aria-hidden="true">
+                        <circle cx="80" cy="80" r="68" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="7"/>
+                        <circle cx="80" cy="80" r="68" fill="none" stroke="#EF4444" stroke-width="7" stroke-linecap="round" stroke-dasharray="163 427"/>
+                      </svg>
+                      <div class="phone__ring-center">
+                        <span>Sessão de hoje</span>
+                        <strong>06:00</strong>
+                        <small>Respiração e controle</small>
+                      </div>
+                    </div>
+                    <span class="phone__cta"><span data-icon="play" data-icon-size="9"></span> Iniciar sessão</span>
+                  </div>
+                  <div class="phone__stats">
+                    <div class="phone__stat"><strong>12</strong><span>Sessões</span></div>
+                    <div class="phone__stat"><strong>4</strong><span>Dias ativos</span></div>
+                    <div class="phone__stat"><strong>48m</strong><span>Atividade</span></div>
+                  </div>
+                  <div class="phone__nav">
+                    <span><span data-icon="home" data-icon-size="11"></span>Início</span>
+                    <span><span data-icon="train" data-icon-size="11"></span>Treinar</span>
+                    <span><span data-icon="book" data-icon-size="11"></span>Aprender</span>
+                    <span><span data-icon="chart" data-icon-size="11"></span>Evolução</span>
+                  </div>
+                  <div class="phone__bar"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="confidence">
+      <div class="container confidence__inner">
+        <span class="confidence__label">Princípios do produto</span>
+        <div class="confidence__items">
+          <span class="confidence__item"><span data-icon="shield" data-icon-size="16"></span> Privacidade por padrão</span>
+          <span class="confidence__item"><span data-icon="bookOpen" data-icon-size="16"></span> Educação antes de intensidade</span>
+          <span class="confidence__item"><span data-icon="compass" data-icon-size="16"></span> Ritmo no seu tempo</span>
+          <span class="confidence__item"><span data-icon="alert" data-icon-size="16"></span> Limites claros</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="section" id="plataforma">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__copy reveal">
+            <span class="eyebrow">A plataforma</span>
+            <h2 class="display-2" style="margin-top:16px">Entender. Praticar.<br>Acompanhar.</h2>
+            <p>Uma experiência organizada como um aplicativo de treino, com a responsabilidade de uma plataforma educativa de saúde.</p>
+          </div>
+          <span class="badge badge--neutral reveal">Web app responsivo</span>
+        </div>
+        <div class="pillars">
+          <article class="card pillar reveal" data-index="01">
+            <span class="icon-tile icon-tile--lg" data-icon="bookOpen" data-icon-size="23"></span>
+            <h3>Aprender com fundamento</h3>
+            <p>Conteúdos curtos sobre anatomia básica, respiração, relaxamento e técnica, organizados em uma jornada clara.</p>
+          </article>
+          <article class="card pillar reveal" data-index="02" style="--reveal-delay:80ms">
+            <span class="icon-tile icon-tile--lg" data-icon="train" data-icon-size="23"></span>
+            <h3>Praticar com clareza</h3>
+            <p>O PelvicX Trainer conduz cada fase com cronômetro, áudio opcional e controle total para pausar ou encerrar.</p>
+          </article>
+          <article class="card pillar pillar--accent reveal" data-index="03" style="--reveal-delay:160ms">
+            <span class="icon-tile icon-tile--red icon-tile--lg" data-icon="chart" data-icon-size="23"></span>
+            <h3>Acompanhar hábitos</h3>
+            <p>Veja dias de atividade, sessões concluídas e conteúdos lidos — indicadores de uso, não de resultado clínico.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--line" id="metodo">
+      <div class="container method">
+        <div class="method__copy reveal">
+          <span class="eyebrow">O método, sem atalhos</span>
+          <h2 style="margin-top:16px">Kegel é sobre percepção e controle. Não sobre apertar mais forte.</h2>
+          <p>
+            Os exercícios de Kegel são contrações do assoalho pélvico. Aqui, eles são apresentados como parte de um aprendizado maior:
+            conhecer a região, respirar sem prender o ar, perceber a contração e valorizar o relaxamento.
+          </p>
+          <div class="method__steps">
+            <div class="method__step">
+              <span class="method__step-num">01</span>
+              <div>
+                <strong>Consciência antes da execução</strong>
+                <p>Observe a região e reconheça sensações sem tentar corrigir tudo de uma vez.</p>
+              </div>
+            </div>
+            <div class="method__step">
+              <span class="method__step-num">02</span>
+              <div>
+                <strong>Respiração livre</strong>
+                <p>O ar continua entrando e saindo. Forçar ou prender a respiração não é o caminho.</p>
+              </div>
+            </div>
+            <div class="method__step">
+              <span class="method__step-num">03</span>
+              <div>
+                <strong>Contração e relaxamento</strong>
+                <p>As duas fases importam. Se houver dor ou dificuldade para relaxar, interrompa.</p>
+              </div>
+            </div>
+          </div>
+          <div class="note note--red" style="margin-top:24px">
+            <span data-icon="alert" data-icon-size="17"></span>
+            <span>Este conteúdo não define protocolo clínico individual e não substitui avaliação de fisioterapeuta ou médico.</span>
+          </div>
+        </div>
+
+        <div class="card card--solid rhythm-card reveal">
+          <div class="rhythm-card__top">
+            <span class="rhythm-card__label">Prévia de ritmo</span>
+            <span class="badge badge--demo">demonstração</span>
+          </div>
+          <div class="rhythm-demo">
+            <div class="rhythm-demo__rings" aria-hidden="true"></div>
+            <div class="rhythm-circle" data-rhythm-circle>
+              <span class="rhythm-circle__state" data-rhythm-state>Pronto</span>
+              <strong data-rhythm-time>04</strong>
+              <small>segundos</small>
+            </div>
+          </div>
+          <div>
+            <p class="rhythm-card__caption" data-rhythm-caption>Uma amostra visual do ritmo. Não é uma sessão de treinamento nem uma prescrição.</p>
+            <div class="rhythm-card__controls">
+              <button class="btn btn--primary" type="button" data-rhythm-toggle>
+                <span data-icon="play" data-icon-size="17" data-rhythm-icon></span>
+                <span data-rhythm-label>Experimentar ritmo</span>
+              </button>
+              <span class="badge badge--neutral"><span data-icon="volumeOff" data-icon-size="13"></span> sem áudio</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__copy reveal">
+            <span class="eyebrow">Benefícios potenciais</span>
+            <h2 class="display-2" style="margin-top:16px">Uma base para uma rotina mais consciente.</h2>
+            <p>Sem prometer resultados clínicos. O que a plataforma oferece é estrutura, educação e um caminho possível.</p>
+          </div>
+        </div>
+        <div class="benefits">
+          <article class="benefit reveal">
+            <span class="benefit__num">01 / REPERTÓRIO</span>
+            <h3>Entender o próprio corpo</h3>
+            <p>Conceitos básicos explicados com linguagem direta para reduzir dúvidas e tabus.</p>
+            <div class="benefit__line"></div>
+          </article>
+          <article class="benefit reveal" style="--reveal-delay:70ms">
+            <span class="benefit__num">02 / ROTINA</span>
+            <h3>Praticar no seu tempo</h3>
+            <p>Sessões curtas e conteúdos objetivos para encaixar o aprendizado em dias comuns.</p>
+            <div class="benefit__line"></div>
+          </article>
+          <article class="benefit reveal" style="--reveal-delay:140ms">
+            <span class="benefit__num">03 / CLAREZA</span>
+            <h3>Evitar erros comuns</h3>
+            <p>Orientações sobre respiração, compensações e excesso de esforço durante a prática.</p>
+            <div class="benefit__line"></div>
+          </article>
+          <article class="benefit reveal" style="--reveal-delay:210ms">
+            <span class="benefit__num">04 / CONTINUIDADE</span>
+            <h3>Acompanhar hábitos</h3>
+            <p>Histórico de atividades, calendário e conquistas para apoiar consistência — com espaço para descanso.</p>
+            <div class="benefit__line"></div>
+          </article>
+        </div>
+        <p class="benefits-note">Benefícios potenciais ligados ao aprendizado e à rotina. Nenhuma promessa de cura, melhora sexual ou desempenho é feita.</p>
+      </div>
+    </section>
+
+    <section class="section section--line preview-section" id="app">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <div class="section-head__copy reveal">
+            <span class="eyebrow eyebrow--plain">Demonstração visual</span>
+            <h2 class="display-2" style="margin-top:16px">Por dentro da PelvicX.</h2>
+            <p>Uma prévia da experiência. Explore as abas para conhecer o dashboard, o trainer, a biblioteca e o painel de evolução.</p>
+          </div>
+        </div>
+
+        <div class="preview-shell reveal">
+          <div class="preview-shell__topbar">
+            <div class="preview-shell__window" aria-hidden="true"><span></span><span></span><span></span></div>
+            <div class="preview-tabs" role="tablist" aria-label="Prévia das áreas do aplicativo">
+              <button class="preview-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="pane-dashboard" id="tab-dashboard" data-preview-tab="dashboard">Dashboard</button>
+              <button class="preview-tab" type="button" role="tab" aria-selected="false" aria-controls="pane-trainer" id="tab-trainer" data-preview-tab="trainer" tabindex="-1">Trainer</button>
+              <button class="preview-tab" type="button" role="tab" aria-selected="false" aria-controls="pane-academy" id="tab-academy" data-preview-tab="academy" tabindex="-1">Academy</button>
+              <button class="preview-tab" type="button" role="tab" aria-selected="false" aria-controls="pane-progress" id="tab-progress" data-preview-tab="progress" tabindex="-1">Evolução</button>
+            </div>
+            <span class="badge badge--demo">dados ilustrativos</span>
+          </div>
+          <div class="preview-shell__body">
+            <aside class="preview-sidebar" aria-hidden="true">
+              <span class="brand">
+                <span class="brand__mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round"><path d="M4 16.5 9.2 4l5.6 16L20 8.5"/></svg></span>
+                <span>Pelvic<span class="brand__x">X</span></span>
+              </span>
+              <nav class="preview-nav">
+                <span class="preview-nav__item is-active"><span data-icon="home" data-icon-size="14"></span> Início</span>
+                <span class="preview-nav__item"><span data-icon="train" data-icon-size="14"></span> Treinar</span>
+                <span class="preview-nav__item"><span data-icon="book" data-icon-size="14"></span> Aprender</span>
+                <span class="preview-nav__item"><span data-icon="chart" data-icon-size="14"></span> Evolução</span>
+                <span class="preview-nav__item"><span data-icon="user" data-icon-size="14"></span> Perfil</span>
+              </nav>
+              <div class="preview-sidebar__plan">
+                <span>Plano atual</span>
+                <strong>Performance</strong>
+                <div><i></i></div>
+              </div>
+            </aside>
+            <div class="preview-stage">
+              <div class="preview-pane is-active" id="pane-dashboard" role="tabpanel" aria-labelledby="tab-dashboard" data-preview-pane="dashboard">
+                <div class="preview-head">
+                  <div>
+                    <span class="tiny-label">Sua jornada · Ciclo 01</span>
+                    <h3>Boa tarde, Rafael.</h3>
+                    <p>Um passo de cada vez. Hoje é dia de prática guiada.</p>
+                  </div>
+                  <span class="preview-date"><span data-icon="calendar" data-icon-size="12"></span> Hoje</span>
+                </div>
+                <div class="preview-hero">
+                  <div class="preview-session">
+                    <div class="preview-session__meta"><span class="dot"></span> Sessão de hoje</div>
+                    <h4>Controle e respiração</h4>
+                    <p>Uma prática guiada de 6 minutos para desacelerar e perceber o ritmo.</p>
+                    <div class="preview-session__footer">
+                      <span class="preview-session__btn"><span data-icon="play" data-icon-size="10"></span> Iniciar sessão</span>
+                      <span class="preview-session__time">06:00 · guiada</span>
+                    </div>
+                  </div>
+                  <div class="preview-progress">
+                    <div class="preview-progress__ring">
+                      <svg viewBox="0 0 120 120" aria-hidden="true">
+                        <circle cx="60" cy="60" r="51" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="5"/>
+                        <circle cx="60" cy="60" r="51" fill="none" stroke="#EF4444" stroke-width="5" stroke-linecap="round" stroke-dasharray="122 320"/>
+                      </svg>
+                      <span>38%</span><small>jornada</small>
+                    </div>
+                    <p>9 de 24 sessões</p>
+                  </div>
+                </div>
+                <div class="preview-stats">
+                  <div class="preview-stat"><span>Dias ativos</span><strong>12</strong></div>
+                  <div class="preview-stat"><span>Sequência</span><strong>4 dias</strong></div>
+                  <div class="preview-stat"><span>Tempo total</span><strong>48 min</strong></div>
+                </div>
+                <div class="preview-bottom">
+                  <div class="preview-panel">
+                    <div class="preview-panel__head"><span>Sua semana</span><span>4 atividades</span></div>
+                    <div class="preview-week">
+                      <div><span class="is-done">S</span>seg</div>
+                      <div><span class="is-done">T</span>ter</div>
+                      <div><span>Q</span>qua</div>
+                      <div><span class="is-done">Q</span>qui</div>
+                      <div><span class="is-today">S</span>sex</div>
+                      <div><span>S</span>sáb</div>
+                      <div><span>D</span>dom</div>
+                    </div>
+                  </div>
+                  <div class="preview-panel">
+                    <div class="preview-panel__head"><span>Recomendado</span><span>ver tudo</span></div>
+                    <div class="preview-suggestion">
+                      <span class="preview-suggestion__cover"><img src="assets/images/academy/respiracao.svg" alt="" width="40" height="32"></span>
+                      <div><strong>Respiração: a base que você não precisa forçar</strong><span>5 min de leitura</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="preview-pane" id="pane-trainer" role="tabpanel" aria-labelledby="tab-trainer" data-preview-pane="trainer" hidden>
+                <div class="preview-head">
+                  <div>
+                    <span class="tiny-label">PelvicX Trainer</span>
+                    <h3>Controle suave</h3>
+                    <p>Sessão demonstrativa · 3 séries · 7 repetições</p>
+                  </div>
+                  <span class="preview-date"><span data-icon="volume" data-icon-size="12"></span> áudio ativo</span>
+                </div>
+                <div class="preview-trainer">
+                  <div class="preview-trainer__stage">
+                    <div class="preview-trainer__ring">
+                      <div>
+                        <span>Contração suave</span>
+                        <strong>04</strong>
+                        <small>segundos · rep 3/7</small>
+                      </div>
+                    </div>
+                    <div class="preview-trainer__controls">
+                      <span data-icon="pause" data-icon-size="13"></span>
+                      <span class="is-main" data-icon="play" data-icon-size="15"></span>
+                      <span data-icon="stop" data-icon-size="13"></span>
+                      <span data-icon="vibration" data-icon-size="13"></span>
+                    </div>
+                  </div>
+                  <div class="preview-trainer__side">
+                    <div class="preview-info-card">
+                      <span>Orientação da fase</span>
+                      <strong>Contração leve, sem prender o ar.</strong>
+                      <p>A animação é uma referência visual, não uma medida de força.</p>
+                    </div>
+                    <div class="preview-info-card">
+                      <span>Série 01 de 03</span>
+                      <div class="progress progress--thin" style="margin-top:9px"><div class="progress__bar" style="width:44%"></div></div>
+                    </div>
+                    <div class="preview-info-card">
+                      <span>Fases</span>
+                      <div class="preview-phase-list" style="margin-top:7px">
+                        <span class="preview-phase"><i></i> Preparação</span>
+                        <span class="preview-phase is-active"><i></i> Contração</span>
+                        <span class="preview-phase"><i></i> Relaxamento</span>
+                        <span class="preview-phase"><i></i> Descanso</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="preview-pane" id="pane-academy" role="tabpanel" aria-labelledby="tab-academy" data-preview-pane="academy" hidden>
+                <div class="preview-head">
+                  <div>
+                    <span class="tiny-label">PelvicX Academy</span>
+                    <h3>Aprender no seu ritmo.</h3>
+                    <p>Conteúdos organizados por tema, com favoritos e progresso.</p>
+                  </div>
+                  <span class="preview-date"><span data-icon="search" data-icon-size="12"></span> buscar</span>
+                </div>
+                <div class="preview-academy__filters">
+                  <span>Todos</span><span>Fundamentos</span><span>Respiração</span><span>Técnicas</span><span>Saúde íntima</span>
+                </div>
+                <div class="preview-academy">
+                  <article class="preview-article">
+                    <img src="assets/images/academy/fundamentos.svg" alt="">
+                    <div class="preview-article__body">
+                      <span>Fundamentos</span>
+                      <strong>Assoalho pélvico: seu primeiro mapa</strong>
+                      <small>5 min · concluído</small>
+                    </div>
+                  </article>
+                  <article class="preview-article">
+                    <img src="assets/images/academy/respiracao.svg" alt="">
+                    <div class="preview-article__body">
+                      <span>Respiração</span>
+                      <strong>Respiração: a base que você não precisa forçar</strong>
+                      <small>5 min · continuar</small>
+                    </div>
+                  </article>
+                  <article class="preview-article">
+                    <img src="assets/images/academy/erros.svg" alt="">
+                    <div class="preview-article__body">
+                      <span>Erros comuns</span>
+                      <strong>Sete erros comuns ao praticar Kegel</strong>
+                      <small>7 min · novo</small>
+                    </div>
+                  </article>
+                </div>
+              </div>
+
+              <div class="preview-pane" id="pane-progress" role="tabpanel" aria-labelledby="tab-progress" data-preview-pane="progress" hidden>
+                <div class="preview-head">
+                  <div>
+                    <span class="tiny-label">Minha evolução</span>
+                    <h3>Hábitos em movimento.</h3>
+                    <p>Dados de atividade da plataforma, sem métricas clínicas.</p>
+                  </div>
+                  <span class="preview-date"><span data-icon="calendar" data-icon-size="12"></span> Fev 2026</span>
+                </div>
+                <div class="preview-chart">
+                  <div class="preview-panel__head"><span>Atividade por semana</span><span>últimas 6 semanas</span></div>
+                  <div class="preview-chart__bars">
+                    <span class="preview-chart__bar" style="height:38%"></span>
+                    <span class="preview-chart__bar" style="height:64%"></span>
+                    <span class="preview-chart__bar" style="height:48%"></span>
+                    <span class="preview-chart__bar" style="height:82%"></span>
+                    <span class="preview-chart__bar is-muted" style="height:30%"></span>
+                    <span class="preview-chart__bar" style="height:72%"></span>
+                  </div>
+                  <div class="preview-chart__labels"><span>Sem 1</span><span>Sem 2</span><span>Sem 3</span><span>Sem 4</span><span>Sem 5</span><span>Sem 6</span></div>
+                </div>
+                <div class="preview-summary-grid">
+                  <div class="preview-summary"><span>Tempo total</span><strong>48 min</strong></div>
+                  <div class="preview-summary"><span>Sessões</span><strong>12</strong></div>
+                  <div class="preview-summary"><span>Conclusão</span><strong>86%</strong></div>
+                  <div class="preview-summary"><span>Conteúdos</span><strong>5</strong></div>
+                </div>
+                <div class="preview-badges">
+                  <span class="preview-badge"><span data-icon="award" data-icon-size="12"></span> Primeira sessão</span>
+                  <span class="preview-badge"><span data-icon="flame" data-icon-size="12"></span> Consistência mensal</span>
+                  <span class="preview-badge"><span data-icon="bookOpen" data-icon-size="12"></span> Biblioteca explorada</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="text-xs text-muted" style="margin-top:14px;text-align:center">Prévia ilustrativa com dados fictícios de navegação. A interface real é personalizada pelo seu perfil educativo.</p>
+      </div>
+    </section>
+
+    <section class="section" id="como-funciona">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__copy reveal">
+            <span class="eyebrow">Como funciona</span>
+            <h2 class="display-2" style="margin-top:16px">Do primeiro clique à sua rotina.</h2>
+            <p>Um caminho direto, sem etapas escondidas e com o preço do relatório transparente antes de qualquer pagamento.</p>
+          </div>
+        </div>
+        <div class="steps">
+          <article class="step reveal">
+            <div class="step__top"><span class="step__num">01</span><span class="step__icon" data-icon="list" data-icon-size="18"></span></div>
+            <h3>Responda ao quiz</h3>
+            <p>12 perguntas sobre objetivos, familiaridade e disponibilidade. Você pode pular perguntas sensíveis.</p>
+            <span class="step__arrow" aria-hidden="true"><span data-icon="chevronRight" data-icon-size="11"></span></span>
+          </article>
+          <article class="step reveal" style="--reveal-delay:70ms">
+            <div class="step__top"><span class="step__num">02</span><span class="step__icon" data-icon="compass" data-icon-size="18"></span></div>
+            <h3>Receba seu perfil</h3>
+            <p>Veja gratuitamente seu objetivo, nível autodeclarado, disponibilidade e orientações de segurança.</p>
+            <span class="step__arrow" aria-hidden="true"><span data-icon="chevronRight" data-icon-size="11"></span></span>
+          </article>
+          <article class="step reveal" style="--reveal-delay:140ms">
+            <div class="step__top"><span class="step__num">03</span><span class="step__icon" data-icon="fileText" data-icon-size="18"></span></div>
+            <h3>Acesse o relatório</h3>
+            <p>Por R$ 9,90, pagamento único, desbloqueie o relatório educativo completo e 3 dias de experiência.</p>
+            <span class="step__arrow" aria-hidden="true"><span data-icon="chevronRight" data-icon-size="11"></span></span>
+          </article>
+          <article class="step reveal" style="--reveal-delay:210ms">
+            <div class="step__top"><span class="step__num">04</span><span class="step__icon" data-icon="train" data-icon-size="18"></span></div>
+            <h3>Siga na plataforma</h3>
+            <p>Se fizer sentido, escolha um plano e continue com a jornada completa. Sem renovação automática.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--line" id="jornada">
+      <div class="container journey">
+        <div class="journey__intro reveal">
+          <span class="eyebrow">A jornada</span>
+          <h2 style="margin-top:16px">Quatro etapas. Um passo de cada vez.</h2>
+          <p>
+            A jornada foi organizada para respeitar o aprendizado. Cada etapa aprofunda o anterior,
+            sem incentivar aumento indiscriminado de intensidade ou frequência.
+          </p>
+          <a class="btn btn--secondary" href="quiz.html" style="margin-top:26px">Começar pelo meu perfil <span data-icon="arrowRight" data-icon-size="17" data-icon-class="icon--arrow"></span></a>
+          <div class="note" style="margin-top:18px">
+            <span data-icon="info" data-icon-size="16"></span>
+            <span>Conteúdo demonstrativo. A progressão clínica depende de avaliação individual.</span>
+          </div>
+        </div>
+        <div class="journey__stages">
+          <article class="journey-row reveal">
+            <span class="journey-row__num">01</span>
+            <div>
+              <div class="journey-row__head"><h3>Fundamentos</h3><span>Etapa introdutória</span></div>
+              <p>Anatomia básica, conhecimento corporal, respiração e a diferença entre contrair e relaxar.</p>
+              <div class="journey-row__tags"><span>Anatomia básica</span><span>Respiração</span><span>Contração</span><span>Relaxamento</span></div>
+            </div>
+          </article>
+          <article class="journey-row reveal" style="--reveal-delay:70ms">
+            <span class="journey-row__num">02</span>
+            <div>
+              <div class="journey-row__head"><h3>Consciência e controle</h3><span>Prática educativa</span></div>
+              <p>Coordenação muscular, identificação de erros comuns e técnicas para uma prática mais clara.</p>
+              <div class="journey-row__tags"><span>Coordenação</span><span>Erros comuns</span><span>Técnica</span></div>
+            </div>
+          </article>
+          <article class="journey-row reveal" style="--reveal-delay:140ms">
+            <span class="journey-row__num">03</span>
+            <div>
+              <div class="journey-row__head"><h3>Desenvolvimento</h3><span>Consistência</span></div>
+              <p>Sessões guiadas, construção de rotina e progressão somente quando clinicamente apropriada.</p>
+              <div class="journey-row__tags"><span>Sessões guiadas</span><span>Consistência</span><span>Critério</span></div>
+            </div>
+          </article>
+          <article class="journey-row reveal" style="--reveal-delay:210ms">
+            <span class="journey-row__num">04</span>
+            <div>
+              <div class="journey-row__head"><h3>Manutenção</h3><span>Longo prazo</span></div>
+              <p>Revisão de fundamentos, construção de hábitos e uma rotina de manutenção sustentável.</p>
+              <div class="journey-row__tags"><span>Revisão</span><span>Hábitos</span><span>Manutenção</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="privacy-panel reveal">
+          <div class="privacy-panel__copy">
+            <span class="badge badge--red"><span class="dot"></span> Privacidade desde o início</span>
+            <h2>Seu corpo. Seus dados. Seu controle.</h2>
+            <p>
+              Informações sobre saúde íntima exigem cuidado. A demonstração foi construída com minimização de dados,
+              separação entre informações comerciais e educativas e opções claras de exclusão.
+            </p>
+            <ul class="privacy-list">
+              <li><span data-icon="check" data-icon-size="16"></span> Respostas do quiz ficam apenas na sessão do navegador.</li>
+              <li><span data-icon="check" data-icon-size="16"></span> Nenhuma resposta sensível é inserida em URLs ou eventos de anúncios.</li>
+              <li><span data-icon="check" data-icon-size="16"></span> O localStorage guarda somente dados de conta, preferências e atividades.</li>
+              <li><span data-icon="check" data-icon-size="16"></span> Você pode exportar ou excluir seus dados na área de perfil.</li>
+            </ul>
+            <a class="btn btn--secondary" href="privacidade.html" style="margin-top:28px">Ler a política de privacidade</a>
+          </div>
+          <div class="privacy-panel__visual" aria-hidden="true">
+            <div class="privacy-shield">
+              <div class="privacy-shield__inner"><span data-icon="shield" data-icon-size="40"></span></div>
+            </div>
+            <span class="privacy-chip privacy-chip--a"><span data-icon="lock" data-icon-size="12"></span> respostas na sessão</span>
+            <span class="privacy-chip privacy-chip--b"><span data-icon="eyeOff" data-icon-size="12"></span> sem pixels de saúde</span>
+            <span class="privacy-chip privacy-chip--c"><span data-icon="trash" data-icon-size="12"></span> exclusão disponível</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--line" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-layout__intro reveal">
+          <span class="eyebrow">Perguntas frequentes</span>
+          <h2 style="margin-top:16px">Antes de começar.</h2>
+          <p>Respostas diretas sobre o que a PelvicX é — e o que ela não se propõe a fazer.</p>
+          <a href="privacidade.html"><span data-icon="shield" data-icon-size="16"></span> Entenda nossa abordagem de privacidade</a>
+        </div>
+        <div class="accordion faq reveal" data-accordion>
+          <div class="accordion__item">
+            <button class="accordion__trigger" type="button" aria-expanded="false">
+              A PelvicX substitui fisioterapia ou avaliação médica?
+              <span data-icon="chevronDown" data-icon-size="18"></span>
+            </button>
+            <div class="accordion__panel"><div><p>Não. A PelvicX é uma plataforma educativa e de treinamento guiado. Ela não realiza exame físico, não mede força muscular, não diagnostica condições e não substitui o acompanhamento de um profissional de saúde.</p></div></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger" type="button" aria-expanded="false">
+              Preciso ter experiência com exercícios de Kegel?
+              <span data-icon="chevronDown" data-icon-size="18"></span>
+            </button>
+            <div class="accordion__panel"><div><p>Não. A experiência começa pelos fundamentos e foi organizada para quem está tendo contato com o tema pela primeira vez, além de oferecer revisões para quem já conhece.</p></div></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger" type="button" aria-expanded="false">
+              O quiz faz diagnóstico ou calcula minha força muscular?
+              <span data-icon="chevronDown" data-icon-size="18"></span>
+            </button>
+            <div class="accordion__panel"><div><p>Não. O quiz organiza seus objetivos e preferências de aprendizado. Ele não atribui doenças, não estima força muscular e não apresenta percentuais clínicos. A triagem de segurança apenas orienta quando buscar avaliação profissional.</p></div></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger" type="button" aria-expanded="false">
+              Quais dados ficam salvos no navegador?
+              <span data-icon="chevronDown" data-icon-size="18"></span>
+            </button>
+            <div class="accordion__panel"><div><p>As respostas brutas do quiz e da triagem ficam somente na sessão atual do navegador (sessionStorage). O localStorage guarda dados de conta, preferências, atividades registradas e um resumo educativo mínimo. Não armazenamos respostas sobre dor ou sintomas de forma persistente. Saiba mais na página de privacidade.</p></div></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger" type="button" aria-expanded="false">
+              Como funciona o pagamento nesta demonstração?
+              <span data-icon="chevronDown" data-icon-size="18"></span>
+            </button>
+            <div class="accordion__panel"><div><p>O pagamento é simulado. Nenhuma cobrança real é feita e nenhum dado de cartão é solicitado. Em produção, checkout, confirmação e liberação de acesso deverão ser processados no servidor, com um gateway de pagamento.</p></div></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger" type="button" aria-expanded="false">
+              Os planos têm renovação automática?
+              <span data-icon="chevronDown" data-icon-size="18"></span>
+            </button>
+            <div class="accordion__panel"><div><p>Não. Nesta versão, todos os planos são de pagamento único pelo período escolhido, sem renovação automática. Os valores mensais exibidos são apenas uma equivalência do total do período.</p></div></div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger" type="button" aria-expanded="false">
+              Quando devo interromper uma sessão?
+              <span data-icon="chevronDown" data-icon-size="18"></span>
+            </button>
+            <div class="accordion__panel"><div><p>Interrompa imediatamente se sentir dor, pressão incomum, tontura, desconforto ou dificuldade para respirar. Se houver dor pélvica, dificuldade para relaxar ou sintomas urinários relevantes, procure avaliação profissional antes de iniciar exercícios de fortalecimento.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="final-cta reveal">
+          <div class="final-cta__content">
+            <span class="eyebrow eyebrow--plain">Seu próximo passo</span>
+            <h2>Conheça seu perfil educativo.</h2>
+            <p>Comece com um quiz gratuito, entenda seu ponto de partida e decida com calma se o relatório completo e a plataforma fazem sentido para você.</p>
+            <a class="btn btn--primary btn--lg" href="quiz.html">
+              Descobrir meu perfil gratuito
+              <span data-icon="arrowRight" data-icon-size="18" data-icon-class="icon--arrow"></span>
+            </a>
+            <small>Sem cartão no quiz. Relatório completo por R$ 9,90, pagamento único.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html" aria-label="PelvicX — início">
+            <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round"><path d="M4 16.5 9.2 4l5.6 16L20 8.5"/></svg></span>
+            <span>Pelvic<span class="brand__x">X</span></span>
+          </a>
+          <p>Educação, consciência corporal e treinamento guiado do assoalho pélvico masculino.</p>
+          <span class="footer__demo"><span data-icon="info" data-icon-size="12"></span> Produto demonstrativo · v1.0</span>
+        </div>
+        <div class="footer__col">
+          <h4>Produto</h4>
+          <a href="#plataforma">Plataforma</a>
+          <a href="#metodo">Método</a>
+          <a href="#app">Por dentro do app</a>
+          <a href="planos.html">Planos</a>
+        </div>
+        <div class="footer__col">
+          <h4>Começar</h4>
+          <a href="quiz.html">Quiz gratuito</a>
+          <a href="login.html">Entrar</a>
+          <a href="resultado.html">Meu resultado</a>
+          <a href="relatorio.html">Meu relatório</a>
+        </div>
+        <div class="footer__col">
+          <h4>Institucional</h4>
+          <a href="privacidade.html">Privacidade</a>
+          <a href="termos.html">Termos de uso</a>
+          <a href="mailto:privacidade@pelvicx.app">Contato</a>
+          <p style="margin-top:12px">Conteúdo educativo. Não substitui avaliação profissional.</p>
+        </div>
+      </div>
+      <div class="footer__disclaimer">
+        PelvicX é uma demonstração de produto. Os textos educativos estão pendentes de revisão por profissional de fisioterapia pélvica.
+        A plataforma não realiza diagnóstico, não estima força muscular e não promete resultados clínicos, sexuais ou de desempenho.
+        Em caso de dor, dificuldade para relaxar ou sintomas urinários, procure um profissional de saúde.
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-current-year></span> PelvicX. Todos os direitos reservados.</span>
+        <div class="footer__bottom-links">
+          <a href="privacidade.html">Privacidade</a>
+          <a href="termos.html">Termos</a>
+          <a href="#conteudo">Voltar ao topo</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <noscript>
+    <div style="position:fixed;inset:auto 16px 16px;z-index:300;padding:16px;border:1px solid #EF4444;border-radius:12px;background:#1F2937;color:#fff;font-family:sans-serif;font-size:14px">
+      A PelvicX precisa de JavaScript para o quiz, as sessões guiadas e a experiência personalizada. Ative o JavaScript no seu navegador.
+    </div>
+  </noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

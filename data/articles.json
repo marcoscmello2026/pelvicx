@@ -1,0 +1,664 @@
+{
+  "meta": {
+    "version": "1.0-demo",
+    "status": "conteudo-demonstrativo",
+    "notice": "Todos os artigos são materiais educativos demonstrativos e estão pendentes de revisão por profissional de fisioterapia pélvica. Não substituem avaliação individual."
+  },
+  "categories": [
+    { "id": "fundamentos", "label": "Fundamentos", "icon": "bookOpen" },
+    { "id": "anatomia", "label": "Anatomia", "icon": "body" },
+    { "id": "respiracao", "label": "Respiração", "icon": "wind" },
+    { "id": "consciencia-corporal", "label": "Consciência corporal", "icon": "compass" },
+    { "id": "tecnicas", "label": "Técnicas", "icon": "target" },
+    { "id": "saude-intima", "label": "Saúde íntima", "icon": "heart" },
+    { "id": "erros-comuns", "label": "Erros comuns", "icon": "alert" },
+    { "id": "perguntas-frequentes", "label": "Perguntas frequentes", "icon": "info" }
+  ],
+  "articles": [
+    {
+      "id": "pelvic-floor-101",
+      "title": "Assoalho pélvico: seu primeiro mapa",
+      "category": "Fundamentos",
+      "categoryId": "fundamentos",
+      "excerpt": "Uma introdução simples ao conjunto de músculos que participa do suporte, da continência e da função sexual.",
+      "readTime": 5,
+      "cover": "assets/images/academy/fundamentos.svg",
+      "coverAlt": "Ilustração abstrata de camadas concêntricas representando o assoalho pélvico.",
+      "featured": true,
+      "level": "Essencial",
+      "sections": [
+        {
+          "heading": "O que é essa região",
+          "paragraphs": [
+            "O assoalho pélvico é um conjunto de músculos e tecidos que forma uma espécie de base para a pelve. Ele participa de funções como sustentar órgãos pélvicos, ajudar no controle urinário e fecal e contribuir para a função sexual.",
+            "Falar em assoalho pélvico não é falar de um único músculo. É uma região com camadas, direções de fibras e funções que se coordenam. Por isso, perceber o conjunto é mais útil do que tentar encontrar um ponto isolado e apertá-lo com força."
+          ]
+        },
+        {
+          "heading": "Contrair, relaxar e coordenar",
+          "paragraphs": [
+            "A musculatura pélvica se contrai e relaxa ao longo do dia, muitas vezes sem que percebamos. O aprendizado começa por notar essas mudanças com menos esforço: uma leve sensação de elevação interna ao contrair e uma sensação de soltura ao relaxar.",
+            "Força sem coordenação não é o objetivo educativo aqui. O foco é entender o mapa, reconhecer sensações e praticar com conforto."
+          ]
+        },
+        {
+          "heading": "O que este conteúdo não faz",
+          "paragraphs": [
+            "Este artigo não avalia sua musculatura, não mede força e não indica um protocolo individual. Se existir dor, dificuldade de relaxamento ou sintomas urinários, a avaliação profissional deve vir antes de qualquer rotina de fortalecimento."
+          ]
+        }
+      ],
+      "takeaways": [
+        "O assoalho pélvico é um conjunto de músculos e tecidos, não um único ponto.",
+        "Percepção e relaxamento fazem parte do aprendizado.",
+        "Conteúdo educativo não substitui avaliação profissional."
+      ]
+    },
+    {
+      "id": "body-awareness",
+      "title": "Consciência corporal sem cobrança",
+      "category": "Consciência corporal",
+      "categoryId": "consciencia-corporal",
+      "excerpt": "Como observar a região pélvica com curiosidade, sem transformar a prática em uma prova de desempenho.",
+      "readTime": 4,
+      "cover": "assets/images/academy/consciencia.svg",
+      "coverAlt": "Linhas suaves formando uma silhueta abstrata e um círculo de atenção.",
+      "featured": true,
+      "level": "Essencial",
+      "sections": [
+        {
+          "heading": "Observar antes de corrigir",
+          "paragraphs": [
+            "Consciência corporal é a capacidade de notar sensações, posições e tensões sem julgar imediatamente. Antes de tentar mudar algo, vale perceber como você está: ombros elevados? mandíbula apertada? respiração curta?",
+            "Na região pélvica, essa observação pode começar pelo contato com a cadeira, pelo apoio dos pés e pela sensação de peso do corpo. Não é necessário contrair nada para começar."
+          ]
+        },
+        {
+          "heading": "Um escaneamento de dois minutos",
+          "paragraphs": [
+            "Sente-se com os pés apoiados. Respire algumas vezes sem controlar o ritmo. Note o movimento da respiração nas costelas, no abdômen e na região do períneo, sem forçar.",
+            "Depois, perceba se há tensão desnecessária. Você não precisa eliminar a tensão agora; apenas reconheça. A percepção repetida tende a tornar o ajuste mais natural."
+          ]
+        },
+        {
+          "heading": "Sem pressa de sentir igual",
+          "paragraphs": [
+            "Cada pessoa descreve as sensações de uma forma. Algumas percebem elevação, outras notam um leve fechamento ou uma mudança na pressão. Não existe uma sensação obrigatória para validar a prática.",
+            "Se houver dor ou desconforto, interrompa e procure orientação profissional."
+          ]
+        }
+      ],
+      "takeaways": [
+        "Observe antes de tentar corrigir.",
+        "A respiração é uma porta de entrada para a percepção.",
+        "Sensações variam entre pessoas e não precisam ser forçadas."
+      ]
+    },
+    {
+      "id": "breathing-basics",
+      "title": "Respiração: a base que você não precisa forçar",
+      "category": "Respiração",
+      "categoryId": "respiracao",
+      "excerpt": "Entenda a relação entre diafragma, respiração e assoalho pélvico sem prender o ar ou empurrar a barriga.",
+      "readTime": 5,
+      "cover": "assets/images/academy/respiracao.svg",
+      "coverAlt": "Ondas concêntricas e linhas de ar em composição minimalista.",
+      "featured": true,
+      "level": "Essencial",
+      "sections": [
+        {
+          "heading": "O diafragma em movimento",
+          "paragraphs": [
+            "O diafragma é um músculo em forma de cúpula que participa da respiração. Quando inspiramos, ele se move e a caixa torácica se expande. A pressão dentro do abdômen também se reorganiza, e o assoalho pélvico responde a essa dinâmica.",
+            "Isso não significa que você precise “empurrar” o assoalho para baixo ou para cima. O sistema já se organiza quando a respiração acontece de forma tranquila."
+          ]
+        },
+        {
+          "heading": "Uma respiração de 360 graus",
+          "paragraphs": [
+            "Em vez de tentar encher apenas a barriga, observe a expansão ao redor das costelas e a parte posterior do tronco. Mantenha o ar entrando pelo nariz, em um volume confortável. Não prenda a respiração.",
+            "Você pode colocar uma mão nas costelas e outra no abdômen para receber feedback. O objetivo é perceber, não executar perfeitamente."
+          ]
+        },
+        {
+          "heading": "Respiração e contração não competem",
+          "paragraphs": [
+            "Durante uma contração suave, a respiração deve continuar acontecendo. Prender o ar aumenta a tensão e dificulta a coordenação. Se perceber que está segurando a respiração, reduza o esforço e retome o ritmo natural.",
+            "Sintomas como tontura, dor ou desconforto indicam que você deve parar."
+          ]
+        }
+      ],
+      "takeaways": [
+        "A respiração tranquila já mobiliza o diafragma e a pelve.",
+        "Expanda o volume de ar sem forçar nem prender.",
+        "A contração deve acontecer junto com a respiração, não contra ela."
+      ]
+    },
+    {
+      "id": "contract-relax",
+      "title": "Contrair e relaxar: as duas metades do exercício",
+      "category": "Técnicas",
+      "categoryId": "tecnicas",
+      "excerpt": "Um guia educativo para diferenciar contração suave e relaxamento completo, sem excesso de esforço.",
+      "readTime": 6,
+      "cover": "assets/images/academy/tecnicas.svg",
+      "coverAlt": "Dois círculos concêntricos conectados por uma linha, representando contração e relaxamento.",
+      "featured": true,
+      "level": "Essencial",
+      "sections": [
+        {
+          "heading": "O que é uma contração suave",
+          "paragraphs": [
+            "Uma referência comum é imaginar que você está tentando interromper suavemente o fluxo de urina. Essa imagem ajuda a localizar a região, mas não deve ser transformada em hábito durante a micção. O exercício é feito fora do banheiro.",
+            "A contração inicial deve ser leve o suficiente para permitir que você continue respirando e mantenha o restante do corpo relativamente tranquilo. Não é preciso apertar glúteos, coxas ou abdômen."
+          ]
+        },
+        {
+          "heading": "O relaxamento merece o mesmo tempo",
+          "paragraphs": [
+            "Depois de contrair, solte de forma consciente. O relaxamento não é apenas “parar de fazer força”; é permitir que a região volte ao repouso. Algumas pessoas precisam de mais tempo para sentir essa volta.",
+            "Se o relaxamento parecer incompleto ou desconfortável, não aumente a intensidade. Reduza a contração ou interrompa a sessão."
+          ]
+        },
+        {
+          "heading": "Frequência não é intensidade",
+          "paragraphs": [
+            "Este conteúdo não prescreve uma dose clínica. As sessões da demonstração usam tempos e repetições explicitamente demonstrativos. Em uma orientação profissional, a dose é individualizada e depende de avaliação.",
+            "Qualquer dor, pressão incomum ou dificuldade persistente para relaxar pede pausa e avaliação."
+          ]
+        }
+      ],
+      "takeaways": [
+        "A contração educativa é leve e preserva a respiração.",
+        "Relaxar completamente é parte do exercício.",
+        "Não transforme a interrupção do fluxo urinário em hábito."
+      ]
+    },
+    {
+      "id": "pelvic-anatomy",
+      "title": "Anatomia básica da pelve masculina",
+      "category": "Anatomia",
+      "categoryId": "anatomia",
+      "excerpt": "Uma visão introdutória e esquemática da pelve, sem transformar anatomia em diagnóstico.",
+      "readTime": 6,
+      "cover": "assets/images/academy/anatomia.svg",
+      "coverAlt": "Estrutura geométrica abstrata inspirada na pelve.",
+      "featured": true,
+      "level": "Essencial",
+      "sections": [
+        {
+          "heading": "Uma região integrada",
+          "paragraphs": [
+            "A pelve abriga estruturas do sistema urinário, digestivo e reprodutor, além de músculos, fáscias, nervos e vasos. O assoalho pélvico funciona como parte de um sistema, não como uma peça isolada.",
+            "Por essa integração, sintomas percebidos em uma área podem ter relações com outras estruturas. Apenas uma avaliação profissional pode investigar essas relações."
+          ]
+        },
+        {
+          "heading": "Camadas e funções",
+          "paragraphs": [
+            "A musculatura pélvica é organizada em camadas e participa do suporte, do controle esfincteriano e da resposta sexual. O diafragma e os músculos do abdômen também participam da dinâmica de pressão dentro do tronco.",
+            "Ilustrações educativas são simplificadas e não mostram todas as variações anatômicas. Elas ajudam a orientar o estudo, mas não substituem um exame."
+          ]
+        },
+        {
+          "heading": "Por que “força” não conta a história toda",
+          "paragraphs": [
+            "Contração, relaxamento, coordenação e percepção são dimensões diferentes. Um músculo pode ser forte e ainda apresentar dificuldade de relaxar. Sem avaliação física, não é possível concluir nada sobre a força ou a função individual.",
+            "A plataforma não calcula percentuais de força, tônus ou melhora clínica."
+          ]
+        }
+      ],
+      "takeaways": [
+        "A pelve integra músculos, órgãos, nervos e tecido conjuntivo.",
+        "Anatomia educativa simplificada não substitui exame profissional.",
+        "Força, relaxamento e coordenação são dimensões distintas."
+      ]
+    },
+    {
+      "id": "coordination",
+      "title": "Coordenação: o ritmo antes da intensidade",
+      "category": "Técnicas",
+      "categoryId": "tecnicas",
+      "excerpt": "Como praticar a alternância entre contrair, respirar e relaxar de forma mais harmônica.",
+      "readTime": 5,
+      "cover": "assets/images/academy/tecnicas.svg",
+      "coverAlt": "Composição de linhas rítmicas e círculos em vermelho e cinza.",
+      "featured": false,
+      "level": "Intermediário",
+      "sections": [
+        {
+          "heading": "O corpo não trabalha em partes separadas",
+          "paragraphs": [
+            "Ao contrair o assoalho pélvico, é comum que outras regiões participem sem que a gente perceba. O objetivo educativo é reduzir compensações: ombros, mandíbula, glúteos e coxas podem relaxar enquanto a pelve faz um esforço leve.",
+            "Coordenação não é fazer mais; é fazer de forma mais clara e sustentável."
+          ]
+        },
+        {
+          "heading": "Um exercício de percepção",
+          "paragraphs": [
+            "Sente-se confortavelmente. Faça uma inspiração calma e, ao expirar, tente uma contração suave por alguns segundos. Continue respirando. Solte por mais tempo do que contraiu.",
+            "Observe se a respiração mudou de forma brusca. Se mudou, reduza o esforço. Repita apenas enquanto estiver confortável."
+          ]
+        },
+        {
+          "heading": "Aprendizado sem pressa",
+          "paragraphs": [
+            "A qualidade da percepção é mais importante do que o número de repetições nesta fase. O Trainer da plataforma usa tempos demonstrativos e permite pausar ou encerrar a qualquer momento.",
+            "Não progrida em intensidade se houver dúvida, dor ou dificuldade para relaxar."
+          ]
+        }
+      ],
+      "takeaways": [
+        "Reduza compensações em vez de aumentar o esforço.",
+        "Alterne contração e relaxamento mantendo a respiração.",
+        "Pausar e encerrar são escolhas válidas."
+      ]
+    },
+    {
+      "id": "common-mistakes",
+      "title": "Sete erros comuns ao praticar Kegel",
+      "category": "Erros comuns",
+      "categoryId": "erros-comuns",
+      "excerpt": "Equívocos frequentes que podem tornar a prática desconfortável — e como adotar uma postura mais consciente.",
+      "readTime": 7,
+      "cover": "assets/images/academy/erros.svg",
+      "coverAlt": "Sinal de atenção abstrato em tons de vermelho.",
+      "featured": true,
+      "level": "Essencial",
+      "sections": [
+        {
+          "heading": "Os erros mais comuns",
+          "paragraphs": [
+            "1. Prender a respiração. 2. Apertar glúteos, coxas ou abdômen como se fossem a musculatura pélvica. 3. Contrair com força máxima. 4. Não reservar tempo para relaxar. 5. Aumentar repetições sem avaliar conforto. 6. Praticar todos os dias por obrigação. 7. Ignorar dor ou sintomas para “terminar a meta”."
+          ]
+        },
+        {
+          "heading": "Por que isso importa",
+          "paragraphs": [
+            "A prática guiada deve ser educativa e confortável. Compensações e esforço excessivo dificultam a percepção da musculatura certa e podem gerar desconforto.",
+            "Além disso, mais não significa melhor. Progressão não é uma corrida e não deve ser feita na presença de sintomas."
+          ]
+        },
+        {
+          "heading": "O que fazer em vez disso",
+          "paragraphs": [
+            "Reduza a intensidade, aumente a pausa, mantenha a respiração livre e interrompa se sentir dor. Se houver dificuldade persistente para contrair ou relaxar, procure avaliação profissional em vez de insistir.",
+            "A plataforma não corrige sua técnica em tempo real. Ela apenas oferece um ritmo educativo."
+          ]
+        }
+      ],
+      "takeaways": [
+        "Respiração livre e relaxamento são prioridades.",
+        "Não use força máxima nem ignore desconforto.",
+        "Dificuldade persistente pede avaliação, não insistência."
+      ]
+    },
+    {
+      "id": "technique-checklist",
+      "title": "Checklist de técnica para antes de praticar",
+      "category": "Técnicas",
+      "categoryId": "tecnicas",
+      "excerpt": "Oito pontos de observação para uma sessão mais tranquila e consciente.",
+      "readTime": 4,
+      "cover": "assets/images/academy/tecnicas.svg",
+      "coverAlt": "Lista de verificação abstrata em linhas e círculos.",
+      "featured": false,
+      "level": "Base",
+      "sections": [
+        {
+          "heading": "Antes de começar",
+          "paragraphs": [
+            "Escolha um local tranquilo. Vista roupas confortáveis. Sente-se ou deite-se com apoio. Vá ao banheiro antes, se precisar, para não associar o exercício à urgência.",
+            "A sessão não deve ser feita durante a micção, com bexiga muito cheia ou em situações de dor."
+          ]
+        },
+        {
+          "heading": "Checklist rápido",
+          "paragraphs": [
+            "1. Ombros soltos. 2. Mandíbula relaxada. 3. Respiração livre. 4. Contrações leves. 5. Glúteos e coxas sem aperto excessivo. 6. Relaxamento completo entre repetições. 7. Pausa maior se precisar. 8. Parar imediatamente ao sentir desconforto.",
+            "Use este checklist como apoio de percepção, não como avaliação clínica ou garantia de técnica correta."
+          ]
+        },
+        {
+          "heading": "Depois da sessão",
+          "paragraphs": [
+            "Observe como o corpo está. Não há necessidade de sensação de “esforço” para que a prática tenha valor. Anote apenas se a sessão foi confortável, se precisou pausar e como foi a experiência.",
+            "Em caso de dor ou sintomas, registre para conversar com um profissional."
+          ]
+        }
+      ],
+      "takeaways": [
+        "Prepare o ambiente e o corpo antes de iniciar.",
+        "O checklist é educativo e não substitui avaliação.",
+        "Desconforto é motivo para parar."
+      ]
+    },
+    {
+      "id": "guided-sessions",
+      "title": "Como usar o PelvicX Trainer com segurança",
+      "category": "Fundamentos",
+      "categoryId": "fundamentos",
+      "excerpt": "Entenda as fases da sessão, os controles e quando interromper — com exemplos demonstrativos.",
+      "readTime": 5,
+      "cover": "assets/images/academy/fundamentos.svg",
+      "coverAlt": "Círculo de cronômetro estilizado com fases em arco.",
+      "featured": false,
+      "level": "Base",
+      "sections": [
+        {
+          "heading": "As fases",
+          "paragraphs": [
+            "As sessões demonstrativas têm preparação, contração suave, relaxamento, descanso entre séries e finalização. Cada fase aparece na tela com um tempo e uma instrução.",
+            "O círculo expande na contração e reduz no relaxamento. A animação é uma referência visual, não uma medida de força ou desempenho."
+          ]
+        },
+        {
+          "heading": "Seus controles",
+          "paragraphs": [
+            "Você pode iniciar, pausar, continuar e finalizar. O áudio e a vibração são opcionais. A sessão pode ser encerrada imediatamente a qualquer momento, especialmente se houver desconforto.",
+            "As sessões são demonstrativas. Tempos, repetições e séries não foram individualizados nem revisados como protocolo clínico."
+          ]
+        },
+        {
+          "heading": "Antes de iniciar",
+          "paragraphs": [
+            "A triagem de segurança do quiz não é uma liberação médica. Se qualquer resposta indicou necessidade de avaliação, procure um profissional antes de fazer exercícios de fortalecimento.",
+            "Interrompa se sentir dor, pressão incomum, tontura ou dificuldade para respirar."
+          ]
+        }
+      ],
+      "takeaways": [
+        "As fases são referências educativas, não um protocolo clínico.",
+        "Pausar ou finalizar faz parte do uso correto.",
+        "A triagem não substitui avaliação profissional."
+      ]
+    },
+    {
+      "id": "consistency",
+      "title": "Consistência sem culpa: uma rotina possível",
+      "category": "Fundamentos",
+      "categoryId": "fundamentos",
+      "excerpt": "Como construir regularidade respeitando descanso, imprevistos e a vida real.",
+      "readTime": 5,
+      "cover": "assets/images/academy/fundamentos.svg",
+      "coverAlt": "Sequência de pequenos marcadores em uma linha do tempo.",
+      "featured": false,
+      "level": "Base",
+      "sections": [
+        {
+          "heading": "Menos meta, mais continuidade",
+          "paragraphs": [
+            "Uma rotina de aprendizado não precisa ser diária. O descanso é parte do processo, e faltar um dia não apaga o que você aprendeu.",
+            "Em vez de definir uma meta rígida, escolha um horário e um formato possíveis. Uma sessão curta feita com atenção pode ser mais útil do que uma longa feita com pressa."
+          ]
+        },
+        {
+          "heading": "Um plano mínimo",
+          "paragraphs": [
+            "Reserve dois ou três momentos na semana para conteúdo ou prática. Deixe o app acessível e reduza atritos: fones por perto, espaço livre, lembrete discreto.",
+            "Se a semana fugir do planejado, retome na próxima oportunidade sem compensar com mais intensidade."
+          ]
+        },
+        {
+          "heading": "Atividade registrada não é evolução clínica",
+          "paragraphs": [
+            "O painel mostra dias ativos, sessões concluídas e tempo de atividade. Esses números indicam uso da plataforma, não melhora muscular, cura ou desempenho sexual.",
+            "Não use os gráficos como medida clínica. Eles existem para apoiar hábitos e organização."
+          ]
+        }
+      ],
+      "takeaways": [
+        "Consistência inclui pausas e dias sem prática.",
+        "Atividade registrada não mede resultado clínico.",
+        "Retome sem compensar com mais intensidade."
+      ]
+    },
+    {
+      "id": "progression",
+      "title": "Progressão com critério, não com pressa",
+      "category": "Técnicas",
+      "categoryId": "tecnicas",
+      "excerpt": "Quando faz sentido ajustar uma sessão e por que aumentar a intensidade não deve ser automático.",
+      "readTime": 6,
+      "cover": "assets/images/academy/tecnicas.svg",
+      "coverAlt": "Gráfico ascendente abstrato com patamares e pausas.",
+      "featured": false,
+      "level": "Intermediário",
+      "sections": [
+        {
+          "heading": "Progressão não é obrigação",
+          "paragraphs": [
+            "Em qualquer prática corporal, a progressão deve ser individualizada. O que funciona para uma pessoa pode não funcionar para outra. Nesta demonstração, os níveis são apenas organizações de conteúdo.",
+            "A plataforma não prescreve aumentos de tempo, repetições ou intensidade. Ela oferece sessões de exemplo."
+          ]
+        },
+        {
+          "heading": "Sinais de que é hora de parar",
+          "paragraphs": [
+            "Dor, dificuldade de relaxar, sensação de pressão incomum, tontura ou sintomas urinários são sinais para interromper. Não tente “passar por cima” do desconforto para concluir uma meta.",
+            "Se os sintomas persistirem, procure avaliação profissional."
+          ]
+        },
+        {
+          "heading": "Quando conversar com um profissional",
+          "paragraphs": [
+            "Se você já tem uma rotina e deseja progredir, uma avaliação pode ajudar a identificar se a técnica está adequada e se há necessidade de ajustes. Sem essa avaliação, a decisão mais segura é manter uma prática confortável e não aumentar carga.",
+            "A progressão clínica é uma decisão profissional, não uma conquista de gamificação."
+          ]
+        }
+      ],
+      "takeaways": [
+        "Progressão é individual e não automática.",
+        "Sintomas são motivo para pausar.",
+        "Decisões de carga pedem avaliação profissional."
+      ]
+    },
+    {
+      "id": "fundamentals-review",
+      "title": "Revisão dos fundamentos em cinco minutos",
+      "category": "Fundamentos",
+      "categoryId": "fundamentos",
+      "excerpt": "Recapitule os conceitos essenciais da jornada e identifique o que revisar.",
+      "readTime": 5,
+      "cover": "assets/images/academy/fundamentos.svg",
+      "coverAlt": "Círculo de revisão com cinco pontos conectados.",
+      "featured": false,
+      "level": "Essencial",
+      "sections": [
+        {
+          "heading": "O essencial",
+          "paragraphs": [
+            "O assoalho pélvico participa de suporte, continência e função sexual. Respiração, percepção e relaxamento são tão importantes quanto a contração. A técnica correta é mais relevante do que a intensidade.",
+            "Conteúdo educativo não diagnostica, não mede força e não promete resultados clínicos."
+          ]
+        },
+        {
+          "heading": "Perguntas de auto-observação",
+          "paragraphs": [
+            "Consigo respirar durante uma contração leve? Estou apertando outras regiões? Dou tempo suficiente para relaxar? Sinto desconforto? Tenho dúvidas que merecem avaliação profissional?",
+            "Essas perguntas ajudam a organizar a experiência, mas não são um teste clínico."
+          ]
+        },
+        {
+          "heading": "Próximo passo",
+          "paragraphs": [
+            "Revise os artigos que ficaram menos claros e pratique apenas enquanto estiver confortável. Se houver dor, dificuldade de relaxamento ou sintomas urinários, procure orientação antes de continuar."
+          ]
+        }
+      ],
+      "takeaways": [
+        "Respiração, percepção e relaxamento são fundamentos.",
+        "Auto-observação não é diagnóstico.",
+        "Revisar é parte de aprender."
+      ]
+    },
+    {
+      "id": "habit-building",
+      "title": "Construindo um hábito que caiba na sua semana",
+      "category": "Consciência corporal",
+      "categoryId": "consciencia-corporal",
+      "excerpt": "Estratégias práticas para reduzir atrito e manter contato com o aprendizado sem pressão.",
+      "readTime": 4,
+      "cover": "assets/images/academy/consciencia.svg",
+      "coverAlt": "Linhas de rotina e marcos conectados em composição abstrata.",
+      "featured": false,
+      "level": "Base",
+      "sections": [
+        {
+          "heading": "Escolha um gatilho",
+          "paragraphs": [
+            "Um hábito fica mais fácil quando está ligado a algo que já acontece. Por exemplo: depois do café da manhã, antes do banho ou ao chegar em casa. O gatilho não precisa ser perfeito; precisa ser lembrado.",
+            "Coloque o app em um local visível ou crie um lembrete discreto. Evite notificações que exponham informações íntimas na tela de bloqueio."
+          ]
+        },
+        {
+          "heading": "Comece pequeno",
+          "paragraphs": [
+            "Uma sessão curta ou um artigo de quatro minutos já conta como contato com o aprendizado. Reduza a barreira de entrada em vez de aumentar a cobrança.",
+            "Se um dia não acontecer, retome no próximo sem tentar compensar."
+          ]
+        },
+        {
+          "heading": "Meça o que está sob seu controle",
+          "paragraphs": [
+            "Dias ativos, conteúdos concluídos e sessões finalizadas são medidas de uso. Elas não representam evolução muscular ou resultado clínico. Use-as para organizar sua rotina, não para se comparar com outras pessoas."
+          ]
+        }
+      ],
+      "takeaways": [
+        "Vincule a prática a um gatilho já existente.",
+        "Comece com uma versão mínima e possível.",
+        "Acompanhe comportamento, não resultados clínicos."
+      ]
+    },
+    {
+      "id": "maintenance-routine",
+      "title": "Uma rotina de manutenção para a vida real",
+      "category": "Fundamentos",
+      "categoryId": "fundamentos",
+      "excerpt": "Um exemplo demonstrativo de semana equilibrada, com prática, leitura e descanso.",
+      "readTime": 5,
+      "cover": "assets/images/academy/fundamentos.svg",
+      "coverAlt": "Calendário semanal abstrato com marcações distribuídas.",
+      "featured": false,
+      "level": "Manutenção",
+      "sections": [
+        {
+          "heading": "Equilíbrio antes de volume",
+          "paragraphs": [
+            "Uma rotina de manutenção não é uma maratona. O exemplo abaixo é apenas educativo e não deve ser tratado como prescrição: dois dias de conteúdo, duas sessões guiadas curtas e três dias sem tarefas.",
+            "Ajuste ao seu conforto e às suas necessidades. Descansar faz parte da rotina."
+          ]
+        },
+        {
+          "heading": "Exemplo demonstrativo de semana",
+          "paragraphs": [
+            "Segunda: artigo de fundamentos. Terça: sessão curta. Quarta: descanso. Quinta: revisão de técnica. Sexta: sessão curta. Sábado e domingo: descanso ou leitura leve, se desejar.",
+            "Esse formato não foi individualizado e não substitui orientação profissional."
+          ]
+        },
+        {
+          "heading": "Quando rever o plano",
+          "paragraphs": [
+            "Se houver dor, desconforto persistente ou mudança nos sintomas, pare e procure avaliação. Não aumente a prática para compensar um período de pausa.",
+            "O objetivo da manutenção é preservar o contato com o aprendizado de forma sustentável."
+          ]
+        }
+      ],
+      "takeaways": [
+        "A semana de exemplo é ilustrativa, não prescritiva.",
+        "Descanso e regularidade coexistem.",
+        "Sintomas pedem reavaliação profissional."
+      ]
+    },
+    {
+      "id": "intimate-health",
+      "title": "Saúde íntima masculina: conversa sem tabu",
+      "category": "Saúde íntima",
+      "categoryId": "saude-intima",
+      "excerpt": "Como a educação sobre o assoalho pélvico se relaciona com conforto e saúde sexual, sem promessas.",
+      "readTime": 6,
+      "cover": "assets/images/academy/saude-intima.svg",
+      "coverAlt": "Coração linear e ondas suaves em fundo escuro.",
+      "featured": true,
+      "level": "Essencial",
+      "sections": [
+        {
+          "heading": "Educação, não promessa",
+          "paragraphs": [
+            "A musculatura pélvica participa da resposta sexual, mas não existe uma relação simples de causa e efeito entre fazer exercícios e melhorar desempenho ou prazer. Cada pessoa, cada corpo e cada contexto são diferentes.",
+            "A plataforma não promete melhora sexual, não mede função erétil e não substitui consulta com profissional de saúde."
+          ]
+        },
+        {
+          "heading": "Quando procurar ajuda",
+          "paragraphs": [
+            "Dor durante a relação, dificuldade para urinar, alterações persistentes na sensibilidade ou qualquer sintoma que cause preocupação merecem avaliação. Esses sinais não devem ser tratados apenas com exercícios encontrados na internet.",
+            "Falar sobre saúde íntima é parte do cuidado. Um profissional pode acolher a dúvida sem julgamento."
+          ]
+        },
+        {
+          "heading": "Discrição e consentimento",
+          "paragraphs": [
+            "Você decide o que compartilhar e com quem. A plataforma foi desenhada para reduzir exposição: não inclui respostas sensíveis em URLs, não usa sua triagem em eventos de publicidade e mantém notificações discretas.",
+            "Você pode solicitar a exclusão dos seus dados demonstrativos no perfil."
+          ]
+        }
+      ],
+      "takeaways": [
+        "Educação não é promessa de desempenho.",
+        "Sintomas persistentes pedem avaliação profissional.",
+        "Discrição e consentimento fazem parte do cuidado."
+      ]
+    },
+    {
+      "id": "faq-pelvic-floor",
+      "title": "Perguntas frequentes sobre o assoalho pélvico",
+      "category": "Perguntas frequentes",
+      "categoryId": "perguntas-frequentes",
+      "excerpt": "Respostas curtas para dúvidas comuns, com limites claros sobre o que a educação pode fazer.",
+      "readTime": 7,
+      "cover": "assets/images/academy/faq.svg",
+      "coverAlt": "Símbolos de interrogação abstratos em grade organizada.",
+      "featured": true,
+      "level": "Essencial",
+      "sections": [
+        {
+          "heading": "Kegel resolve qualquer problema?",
+          "paragraphs": [
+            "Não. Exercícios de contração não são adequados para todas as situações. Dor, dificuldade de relaxamento e alguns sintomas urinários podem exigir outra abordagem. A avaliação profissional é o caminho para saber o que faz sentido para você."
+          ]
+        },
+        {
+          "heading": "Quantas vezes por dia devo fazer?",
+          "paragraphs": [
+            "Não há uma dose universal, e esta plataforma não prescreve uma. As sessões exibidas são demonstrativas. Se você tem um objetivo clínico, converse com um profissional para receber orientação individualizada."
+          ]
+        },
+        {
+          "heading": "Posso fazer durante a micção?",
+          "paragraphs": [
+            "Interromper o fluxo urinário repetidamente não deve ser usado como exercício. A contração pode ser identificada fora do banheiro, com a bexiga confortável. Usar a micção como treino pode associar a bexiga a um padrão inadequado."
+          ]
+        },
+        {
+          "heading": "E se eu sentir dor?",
+          "paragraphs": [
+            "Pare. Não insista para completar a sessão. Dor não é sinal de progresso. Procure avaliação de um profissional de saúde para entender o que está acontecendo."
+          ]
+        },
+        {
+          "heading": "A plataforma mede minha força?",
+          "paragraphs": [
+            "Não. Nenhum número exibido aqui representa força muscular, tônus ou melhora clínica. Os gráficos mostram apenas atividades registradas dentro da demonstração."
+          ]
+        }
+      ],
+      "takeaways": [
+        "Não existe dose universal nem solução para todos os casos.",
+        "Dor não é sinal de progresso.",
+        "A plataforma não mede força ou função clínica."
+      ]
+    }
+  ]
+}

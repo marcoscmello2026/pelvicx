@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Quiz gratuito — PelvicX</title>
+  <meta name="description" content="Responda ao quiz educativo da PelvicX e descubra seu perfil de aprendizado. Sem diagnóstico e sem cartão.">
+  <meta name="theme-color" content="#0B0F14">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/quiz.css">
+</head>
+<body class="quiz-page">
+  <a class="skip-link" href="#quiz-content">Ir para o quiz</a>
+  <div class="page-loader" aria-hidden="true"><div class="page-loader__mark"><div class="page-loader__ring"></div></div></div>
+
+  <header class="quiz-header">
+    <div class="quiz-header__inner">
+      <a class="brand" href="index.html" aria-label="PelvicX — início">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16.5 9.2 4l5.6 16L20 8.5"/></svg>
+        </span>
+        <span>Pelvic<span class="brand__x">X</span></span>
+      </a>
+      <div class="quiz-header__meta">
+        <span class="quiz-step-label" data-quiz-step-label>Perfil educativo gratuito</span>
+        <a class="quiz-exit" href="index.html" aria-label="Sair do quiz">
+          <span>Sair</span>
+          <span data-icon="x" data-icon-size="15"></span>
+        </a>
+      </div>
+    </div>
+    <div class="quiz-progress" data-quiz-progress hidden>
+      <div class="quiz-progress__segments" data-quiz-segments role="progressbar" aria-label="Progresso do quiz" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"></div>
+    </div>
+  </header>
+
+  <main class="quiz-main" id="quiz-content">
+    <div data-quiz-view>
+      <div class="quiz-error">
+        <div class="skeleton" style="height:20px;width:140px;margin:0 auto 26px"></div>
+        <div class="skeleton" style="height:44px;width:80%;margin:0 auto 16px"></div>
+        <div class="skeleton" style="height:16px;width:60%;margin:0 auto"></div>
+        <div class="skeleton" style="height:62px;width:100%;margin:36px auto 10px"></div>
+        <div class="skeleton" style="height:62px;width:100%;margin:0 auto 10px"></div>
+        <div class="skeleton" style="height:62px;width:100%;margin:0 auto"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="quiz-footer">
+    <div class="quiz-footer__inner">
+      <span><span data-icon="shield" data-icon-size="13"></span> Respostas sensíveis ficam somente nesta sessão do navegador.</span>
+      <span>Conteúdo educativo · não é diagnóstico</span>
+    </div>
+  </footer>
+
+  <div data-processing-root></div>
+
+  <noscript>
+    <div style="position:fixed;inset:auto 16px 16px;z-index:300;padding:16px;border:1px solid #EF4444;border-radius:12px;background:#1F2937;color:#fff;font-family:sans-serif;font-size:14px">
+      O quiz da PelvicX precisa de JavaScript para funcionar. Ative o JavaScript e recarregue a página.
+    </div>
+  </noscript>
+  <script type="module" src="js/quiz.js"></script>
+</body>
+</html>

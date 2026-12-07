@@ -1,0 +1,166 @@
+/* ============================================================
+   PelvicX · Design tokens
+   Dark, discreet, clinical-grade consumer product.
+   Fontes hospedadas localmente para privacidade e performance.
+   ============================================================ */
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../assets/fonts/inter-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../assets/fonts/inter-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 600 800;
+  font-display: swap;
+  src: url("../assets/fonts/montserrat-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 600 800;
+  font-display: swap;
+  src: url("../assets/fonts/montserrat-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+:root {
+  /* Brand */
+  --red-400: #F87171;
+  --red-500: #EF4444;
+  --red-600: #DC2626;
+  --red-700: #B91C1C;
+  --red-900: #7F1D1D;
+
+  /* Surfaces */
+  --bg: #0B0F14;
+  --bg-deep: #070A0E;
+  --surface: #1F2937;
+  --surface-1: #121923;
+  --surface-2: #17212D;
+  --surface-3: #202C3A;
+  --surface-glass: rgba(17, 24, 33, 0.72);
+  --surface-red: rgba(239, 68, 68, 0.08);
+  --surface-red-strong: rgba(239, 68, 68, 0.14);
+
+  /* Text */
+  --text: #FFFFFF;
+  --text-soft: #E5E7EB;
+  --text-muted: #9CA3AF;
+  --text-dim: #7C8794;
+  --text-on-red: #FFFFFF;
+
+  /* Lines */
+  --line: rgba(255, 255, 255, 0.08);
+  --line-strong: rgba(255, 255, 255, 0.14);
+  --line-red: rgba(239, 68, 68, 0.34);
+  --line-red-soft: rgba(239, 68, 68, 0.18);
+
+  /* Feedback */
+  --success: #34D399;
+  --success-bg: rgba(52, 211, 153, 0.10);
+  --warning: #FBBF24;
+  --warning-bg: rgba(251, 191, 36, 0.10);
+  --info: #60A5FA;
+  --info-bg: rgba(96, 165, 250, 0.10);
+
+  /* Typography */
+  --font-display: "Montserrat", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: clamp(1.5rem, 1.2rem + 1vw, 2rem);
+  --text-3xl: clamp(1.9rem, 1.3rem + 2.2vw, 2.9rem);
+  --text-4xl: clamp(2.35rem, 1.35rem + 3.8vw, 3.9rem);
+  --text-5xl: clamp(2.8rem, 1.35rem + 5.4vw, 5.2rem);
+
+  --lh-tight: 1.08;
+  --lh-snug: 1.25;
+  --lh-base: 1.6;
+  --lh-relaxed: 1.75;
+
+  /* Layout */
+  --container: 1180px;
+  --container-narrow: 880px;
+  --container-xs: 680px;
+  --gutter: clamp(20px, 5vw, 40px);
+  --header-h: 76px;
+  --bottom-nav-h: 74px;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 40px;
+  --space-9: 56px;
+  --space-10: 72px;
+  --space-11: 96px;
+  --space-12: 128px;
+  --section-y: clamp(72px, 10vw, 128px);
+
+  /* Radius */
+  --radius-xs: 8px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-2xl: 32px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.24);
+  --shadow-md: 0 18px 42px -24px rgba(0, 0, 0, 0.8);
+  --shadow-lg: 0 32px 80px -32px rgba(0, 0, 0, 0.92);
+  --shadow-red: 0 18px 48px -18px rgba(239, 68, 68, 0.45);
+  --glow-red: 0 0 0 1px rgba(239, 68, 68, 0.18), 0 12px 40px -18px rgba(239, 68, 68, 0.38);
+  --inset-line: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0.05, 0.36, 1);
+  --dur-fast: 160ms;
+  --dur-base: 260ms;
+  --dur-slow: 520ms;
+  --dur-reveal: 750ms;
+
+  /* Z */
+  --z-header: 80;
+  --z-nav: 70;
+  --z-overlay: 120;
+  --z-modal: 130;
+  --z-toast: 400;
+
+  color-scheme: dark;
+}
+
+/* Slightly larger text preference (Profile > Accessibility) */
+html[data-text-size="large"] {
+  --text-base: 1.0625rem;
+  --text-md: 1.125rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+}

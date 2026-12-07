@@ -1,0 +1,251 @@
+{
+  "meta": {
+    "version": "1.0-demo",
+    "status": "conteudo-demonstrativo",
+    "review": "Pendente de revisão por fisioterapeuta pélvico",
+    "disclaimer": "Este quiz é uma ferramenta educativa. Ele não realiza diagnóstico, não identifica doenças e não estima força muscular."
+  },
+  "questions": [
+    {
+      "id": "age_range",
+      "number": 1,
+      "title": "Em que faixa de idade você está?",
+      "description": "Esta pergunta é opcional. Ela não é usada para diagnóstico e não é gravada no seu perfil persistente. Você pode pular.",
+      "sensitive": true,
+      "skipLabel": "Prefiro não informar",
+      "profileKey": "age",
+      "options": [
+        { "value": "18-29", "label": "18 a 29 anos", "short": "18–29" },
+        { "value": "30-39", "label": "30 a 39 anos", "short": "30–39" },
+        { "value": "40-49", "label": "40 a 49 anos", "short": "40–49" },
+        { "value": "50-59", "label": "50 a 59 anos", "short": "50–59" },
+        { "value": "60+", "label": "60 anos ou mais", "short": "60+" }
+      ]
+    },
+    {
+      "id": "main_goal",
+      "number": 2,
+      "title": "O que você mais gostaria de desenvolver?",
+      "description": "Escolha o objetivo que mais se aproxima do seu momento. Você poderá mudar de foco depois.",
+      "sensitive": false,
+      "skipLabel": "Pular esta pergunta",
+      "profileKey": "goal",
+      "options": [
+        {
+          "value": "awareness",
+          "label": "Consciência corporal",
+          "hint": "Entender melhor a região e perceber sensações.",
+          "icon": "body"
+        },
+        {
+          "value": "control",
+          "label": "Controle e coordenação",
+          "hint": "Aprender a contrair e relaxar com mais clareza.",
+          "icon": "target"
+        },
+        {
+          "value": "routine",
+          "label": "Criar uma rotina consistente",
+          "hint": "Encontrar uma prática possível para o dia a dia.",
+          "icon": "calendar"
+        },
+        {
+          "value": "education",
+          "label": "Aprender os fundamentos",
+          "hint": "Começar pela teoria, com calma e sem pressão.",
+          "icon": "bookOpen"
+        },
+        {
+          "value": "confidence",
+          "label": "Mais confiança com o corpo",
+          "hint": "Construir repertório para se sentir mais seguro.",
+          "icon": "sparkles"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_knowledge",
+      "number": 3,
+      "title": "Como você descreveria seu conhecimento sobre o assoalho pélvico?",
+      "description": "Não existe resposta certa. Isso nos ajuda a calibrar o nível de introdução dos conteúdos.",
+      "sensitive": false,
+      "skipLabel": "Pular esta pergunta",
+      "profileKey": "knowledge",
+      "options": [
+        { "value": "nothing", "label": "Nunca estudei sobre o tema", "short": "Iniciante" },
+        { "value": "heard", "label": "Já ouvi falar, mas conheço pouco", "short": "Conhecimento inicial" },
+        { "value": "basics", "label": "Conheço os conceitos básicos", "short": "Conhecimento básico" },
+        { "value": "good", "label": "Tenho um bom entendimento geral", "short": "Conhecimento intermediário" }
+      ]
+    },
+    {
+      "id": "kegel_familiarity",
+      "number": 4,
+      "title": "Qual é sua familiaridade com exercícios de Kegel?",
+      "description": "Kegel é o nome popular de exercícios de contração do assoalho pélvico. A técnica correta importa mais do que a intensidade.",
+      "sensitive": false,
+      "skipLabel": "Pular esta pergunta",
+      "profileKey": "kegel",
+      "options": [
+        { "value": "never", "label": "Nunca ouvi falar" },
+        { "value": "heard", "label": "Já ouvi falar, mas nunca pratiquei" },
+        { "value": "tried", "label": "Já tentei algumas vezes" },
+        { "value": "practice", "label": "Já pratico ou pratiquei por um período" }
+      ]
+    },
+    {
+      "id": "previous_training",
+      "number": 5,
+      "title": "Você já fez algum treinamento guiado para essa região?",
+      "description": "Considere orientação de profissional, programas ou acompanhamento.",
+      "sensitive": true,
+      "skipLabel": "Prefiro não responder",
+      "profileKey": "experience",
+      "options": [
+        { "value": "none", "label": "Nunca fiz" },
+        { "value": "self", "label": "Tentei sozinho, sem orientação" },
+        { "value": "professional", "label": "Já fiz com orientação profissional" },
+        { "value": "current", "label": "Faço atualmente com acompanhamento" }
+      ]
+    },
+    {
+      "id": "activity_frequency",
+      "number": 6,
+      "title": "Com que frequência você pratica atividade física?",
+      "description": "Essa informação ajuda a pensar em uma rotina de aprendizado que caiba na sua semana.",
+      "sensitive": false,
+      "skipLabel": "Pular esta pergunta",
+      "profileKey": "activity",
+      "options": [
+        { "value": "none", "label": "Raramente ou nunca" },
+        { "value": "1-2", "label": "1 a 2 vezes por semana" },
+        { "value": "3-4", "label": "3 a 4 vezes por semana" },
+        { "value": "5+", "label": "5 vezes ou mais por semana" }
+      ]
+    },
+    {
+      "id": "breathing_knowledge",
+      "number": 7,
+      "title": "O que você sabe sobre respiração e assoalho pélvico?",
+      "description": "A respiração é uma das bases da consciência corporal. Não é preciso saber nada para começar.",
+      "sensitive": false,
+      "skipLabel": "Pular esta pergunta",
+      "profileKey": "breathing",
+      "options": [
+        { "value": "nothing", "label": "Não conheço essa relação" },
+        { "value": "little", "label": "Já ouvi falar, mas não sei explicar" },
+        { "value": "diaphragm", "label": "Entendo o papel do diafragma" },
+        { "value": "practice", "label": "Já pratico respiração com regularidade" }
+      ]
+    },
+    {
+      "id": "contract_relax",
+      "number": 8,
+      "title": "Como você percebe contração e relaxamento muscular?",
+      "description": "Reconhecer o relaxamento é tão importante quanto perceber a contração.",
+      "sensitive": true,
+      "skipLabel": "Prefiro não responder",
+      "profileKey": "perception",
+      "options": [
+        { "value": "nothing", "label": "Não sei identificar a diferença" },
+        { "value": "little", "label": "Percebo algo, mas tenho dúvidas" },
+        { "value": "difference", "label": "Consigo diferenciar contrair e relaxar" },
+        { "value": "confident", "label": "Consigo fazer com clareza e sem prender a respiração" }
+      ]
+    },
+    {
+      "id": "daily_time",
+      "number": 9,
+      "title": "Quanto tempo por dia você consegue reservar para aprender?",
+      "description": "Uma rotina curta e possível costuma ser mais sustentável do que uma promessa ambiciosa.",
+      "sensitive": false,
+      "skipLabel": "Pular esta pergunta",
+      "profileKey": "availability",
+      "options": [
+        { "value": "5", "label": "Até 5 minutos", "short": "5 min/dia" },
+        { "value": "10", "label": "Cerca de 10 minutos", "short": "10 min/dia" },
+        { "value": "15", "label": "Cerca de 15 minutos", "short": "15 min/dia" },
+        { "value": "20", "label": "20 minutos ou mais", "short": "20+ min/dia" }
+      ]
+    },
+    {
+      "id": "content_preference",
+      "number": 10,
+      "title": "Que formato de conteúdo educativo funciona melhor para você?",
+      "description": "Vamos priorizar esse formato nas recomendações da sua experiência.",
+      "sensitive": false,
+      "skipLabel": "Pular esta pergunta",
+      "profileKey": "content",
+      "options": [
+        { "value": "micro", "label": "Conteúdos curtos e diretos", "icon": "clock" },
+        { "value": "articles", "label": "Artigos para ler com calma", "icon": "fileText" },
+        { "value": "audio", "label": "Explicações em áudio", "icon": "volume" },
+        { "value": "visual", "label": "Guias visuais e ilustrações", "icon": "eye" }
+      ]
+    },
+    {
+      "id": "guided_preference",
+      "number": 11,
+      "title": "Que tipo de sessão guiada você prefere?",
+      "description": "As sessões demonstrativas serão ajustadas ao seu ritmo de atenção.",
+      "sensitive": false,
+      "skipLabel": "Pular esta pergunta",
+      "profileKey": "guided",
+      "options": [
+        { "value": "short", "label": "Sessões curtas, de até 5 minutos" },
+        { "value": "medium", "label": "Sessões de 5 a 8 minutos" },
+        { "value": "long", "label": "Sessões de 10 minutos ou mais" },
+        { "value": "unsure", "label": "Ainda não sei; quero experimentar" }
+      ]
+    },
+    {
+      "id": "learning_goals",
+      "number": 12,
+      "title": "O que você gostaria de levar desta experiência?",
+      "description": "Escolha a opção que melhor resume sua expectativa de aprendizado.",
+      "sensitive": false,
+      "skipLabel": "Pular esta pergunta",
+      "profileKey": "learningGoal",
+      "options": [
+        { "value": "understand", "label": "Entender melhor o meu corpo" },
+        { "value": "routine", "label": "Criar uma rotina que eu consiga manter" },
+        { "value": "technique", "label": "Evitar erros comuns de técnica" },
+        { "value": "consistency", "label": "Ser mais consistente com o que aprendo" },
+        { "value": "all", "label": "Um pouco de tudo, com organização" }
+      ]
+    }
+  ],
+  "safety": {
+    "title": "Triagem de segurança",
+    "eyebrow": "Antes de finalizar",
+    "description": "Estas perguntas ajudam a identificar situações em que a avaliação de um profissional de saúde deve vir antes de exercícios de fortalecimento. Elas não geram diagnóstico e suas respostas não são gravadas de forma persistente no dispositivo.",
+    "notice": "Se você sente dor intensa, dificuldade para urinar ou qualquer sintoma súbito, procure atendimento de saúde. Esta triagem não é um serviço de emergência.",
+    "questions": [
+      {
+        "id": "pain",
+        "title": "Você sente dor na região pélvica, no quadril ou no abdômen inferior?",
+        "hint": "Considere dor em repouso, ao urinar, durante atividade física ou relações."
+      },
+      {
+        "id": "relax_difficulty",
+        "title": "Você tem dificuldade para relaxar a musculatura pélvica?",
+        "hint": "Inclui sensação de tensão persistente ou desconforto que não passa."
+      },
+      {
+        "id": "urinary",
+        "title": "Algum sintoma urinário tem chamado sua atenção?",
+        "hint": "Exemplos: urgência, ardência, idas frequentes ou perda de urina."
+      },
+      {
+        "id": "clinical_restriction",
+        "title": "Houve cirurgia pélvica recente ou orientação profissional contra esses exercícios?",
+        "hint": "Também vale para qualquer condição que exija avaliação antes de se exercitar."
+      }
+    ],
+    "options": [
+      { "value": "no", "label": "Não" },
+      { "value": "yes", "label": "Sim" },
+      { "value": "skip", "label": "Prefiro não responder" }
+    ]
+  }
+}
